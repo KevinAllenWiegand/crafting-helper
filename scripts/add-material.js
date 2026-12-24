@@ -59,6 +59,7 @@ function addMaterial(argv) {
     name,
     sources,
   });
+  materials.sort((left, right) => left.name.localeCompare(right.name));
 
   writeJsonArray(gameDirectory, 'materials.json', materials);
   console.log(`Added material "${name}" to game "${resolvedGame}".`);

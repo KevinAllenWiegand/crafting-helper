@@ -98,6 +98,7 @@ function addRecipe(argv) {
     },
     materials: recipeMaterials,
   });
+  recipes.sort((left, right) => left.name.localeCompare(right.name));
 
   writeJsonArray(gameDirectory, 'recipes.json', recipes);
   console.log(`Added recipe "${name}" to game "${resolvedGame}".`);
