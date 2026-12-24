@@ -78,7 +78,3 @@ The scripts reject duplicate names/IDs, missing professions or ingredients, malf
 - Intermediate recipes are displayed in dependency order (deepest dependencies first).
 - Circular recipe dependencies are reported as calculation errors.
 - The app stores the final crafting-list selections in versioned local storage. Derived totals are recalculated on load and are not persisted.
-
-## Notes
-
-The supplied sample data intentionally contains only the information provided. Bronze Bar and Silver Bar are craftable through Mining; Coarse Grinding Stone is craftable through Blacksmithing. Some referenced materials (such as Bronze Bar, Silver Bar, Pristine Leather and Small Lustrous Pearl) do not have complete source metadata in the supplied data, so the UI labels their source as not yet configured rather than inventing one.
