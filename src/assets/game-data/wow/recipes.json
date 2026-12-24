@@ -1,0 +1,510 @@
+[
+  {
+    "id": "veterans-silvered-chain-helm",
+    "professionId": "blacksmithing",
+    "name": "Veteran's Silvered Chain Helm",
+    "category": "Mail Helmet",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 15
+      },
+      {
+        "materialId": "coarse-grinding-stone",
+        "quantity": 6
+      },
+      {
+        "materialId": "silver-bar",
+        "quantity": 4
+      },
+      {
+        "materialId": "pristine-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "small-lustrous-pearl",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "coarse-grinding-stone",
+    "professionId": "blacksmithing",
+    "name": "Coarse Grinding Stone",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "coarse-stone",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "bronze-bar",
+    "professionId": "mining",
+    "name": "Bronze Bar",
+    "category": "Smelted Bars",
+    "yield": {
+      "min": 2,
+      "max": 2
+    },
+    "materials": [
+      {
+        "materialId": "copper-ore",
+        "quantity": 1
+      },
+      {
+        "materialId": "tin-ore",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "silver-bar",
+    "professionId": "mining",
+    "name": "Silver Bar",
+    "category": "Smelted Bars",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "silver-ore",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "copper-bar",
+    "professionId": "mining",
+    "name": "Copper Bar",
+    "category": "Smelted Bars",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-ore",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "copper-tube",
+    "professionId": "engineering",
+    "name": "Copper Tube",
+    "category": "Parts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 2
+      },
+      {
+        "materialId": "weak-flux",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "handful-of-copper-bolts",
+    "professionId": "engineering",
+    "name": "Handful of Copper Bolts",
+    "category": "Parts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "field-guide",
+    "professionId": "skinning",
+    "name": "Field Guide",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 3
+      },
+      {
+        "materialId": "slimy-murloc-scale",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "camp-chair",
+    "professionId": "skinning",
+    "name": "Camp Chair",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 3
+      },
+      {
+        "materialId": "simple-wood",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "lodestone",
+    "professionId": "mining",
+    "name": "Lodestone",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "rough-stone",
+        "quantity": 1
+      },
+      {
+        "materialId": "copper-bar",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "incense-candle",
+    "professionId": "herbalism",
+    "name": "Incense Candle",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "peacebloom",
+        "quantity": 1
+      },
+      {
+        "materialId": "silverleaf",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "mana-well",
+    "professionId": "alchemy",
+    "name": "Mana Well",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "peacebloom",
+        "quantity": 1
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "anvil",
+    "professionId": "blacksmithing",
+    "name": "Anvil",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 5
+      },
+      {
+        "materialId": "coarse-grinding-stone",
+        "quantity": 2
+      },
+      {
+        "materialId": "medium-leather",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "sharpening-wheel",
+    "professionId": "blacksmithing",
+    "name": "Sharpening Wheel",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "rough-stone",
+        "quantity": 1
+      },
+      {
+        "materialId": "copper-bar",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "basic-campfire",
+    "professionId": "cooking",
+    "name": "Basic Campfire",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "simple-wood",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "cookie-s-feast",
+    "professionId": "cooking",
+    "name": "Cookie's Feast",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "mystery-meat",
+        "quantity": 2
+      },
+      {
+        "materialId": "heavy-kodo-meat",
+        "quantity": 1
+      },
+      {
+        "materialId": "soothing-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "enchanted-lute",
+    "professionId": "enchanting",
+    "name": "Enchanted Lute",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "simple-wood",
+        "quantity": 1
+      },
+      {
+        "materialId": "strange-dust",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "reagent-bot",
+    "professionId": "engineering",
+    "name": "Reagent Bot",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "handful-of-copper-bolts",
+        "quantity": 1
+      },
+      {
+        "materialId": "copper-tube",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "linen-bandage",
+    "professionId": "first-aid",
+    "name": "Linen Bandage",
+    "category": "Bandages",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "linen-cloth",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "first-aid-kit",
+    "professionId": "first-aid",
+    "name": "First Aid Kit",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "linen-bandage",
+        "quantity": 3
+      },
+      {
+        "materialId": "refreshing-spring-water",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "camp-tent",
+    "professionId": "leatherworking",
+    "name": "Camp Tent",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "id": "bolt-of-silk-cloth",
+    "professionId": "tailoring",
+    "name": "Bolt of Silk Cloth",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "silk-cloth",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "bolt-of-linen-cloth",
+    "professionId": "tailoring",
+    "name": "Bolt of Linen Cloth",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "linen-cloth",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "spinning-wheel",
+    "professionId": "tailoring",
+    "name": "Spinning Wheel",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "simple-wood",
+        "quantity": 2
+      },
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 5
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "faction-banner",
+    "professionId": "tailoring",
+    "name": "Faction Banner",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-linen-cloth",
+        "quantity": 1
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "fish-bowl",
+    "professionId": "fishing",
+    "name": "Fish Bowl",
+    "category": "Camping",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "raw-brilliant-smallfish",
+        "quantity": 1
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  }
+]

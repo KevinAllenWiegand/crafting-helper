@@ -1,0 +1,74 @@
+[
+  {
+    "id": "alchemy",
+    "name": "Alchemy",
+    "type": "crafting",
+    "sortOrder": 1
+  },
+  {
+    "id": "blacksmithing",
+    "name": "Blacksmithing",
+    "type": "crafting",
+    "sortOrder": 2
+  },
+  {
+    "id": "cooking",
+    "name": "Cooking",
+    "type": "crafting",
+    "sortOrder": 3
+  },
+  {
+    "id": "enchanting",
+    "name": "Enchanting",
+    "type": "crafting",
+    "sortOrder": 4
+  },
+  {
+    "id": "engineering",
+    "name": "Engineering",
+    "type": "crafting",
+    "sortOrder": 5
+  },
+  {
+    "id": "first-aid",
+    "name": "First Aid",
+    "type": "crafting",
+    "sortOrder": 6
+  },
+  {
+    "id": "leatherworking",
+    "name": "Leatherworking",
+    "type": "crafting",
+    "sortOrder": 7
+  },
+  {
+    "id": "tailoring",
+    "name": "Tailoring",
+    "type": "crafting",
+    "sortOrder": 8
+  },
+  {
+    "id": "fishing",
+    "name": "Fishing",
+    "type": "gathering",
+    "sortOrder": 9
+  },
+  {
+    "id": "herbalism",
+    "name": "Herbalism",
+    "type": "gathering",
+    "sortOrder": 10
+  },
+  {
+    "id": "mining",
+    "name": "Mining",
+    "type": "gathering",
+    "sortOrder": 11
+  },
+  {
+    "id": "skinning",
+    "name": "Skinning",
+    "type": "gathering",
+    "sortOrder": 12
+  }
+]

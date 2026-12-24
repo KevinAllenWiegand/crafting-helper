@@ -1,0 +1,193 @@
+<div class="app-shell">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-mark">✦</div>
+      <div>
+        <div class="brand-name">Crafting Helper</div>
+        <div class="brand-subtitle">{{ gameData.dataset().gameName }} · Crafting planner</div>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <span class="save-indicator"><span class="save-dot"></span> Saved locally</span>
+      <span class="version-tag">BETA</span>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <aside class="profession-panel panel">
+      <div class="panel-heading">
+        <div class="eyebrow">WORKBENCH</div>
+        <h2>Professions</h2>
+      </div>
+      <div class="profession-list">
+        @for (profession of professions(); track profession.id) {
+          <button class="profession-button" [class.active]="selectedProfessionId() === profession.id"
+            (click)="selectProfession(profession)">
+            <span class="profession-icon" [class.gathering]="profession.type === 'gathering'">
+              {{ profession.type === 'gathering' ? '◈' : '⚒' }}
+            </span>
+            <span class="profession-copy">
+              <strong>{{ profession.name }}</strong>
+              <small>{{ profession.type === 'gathering' ? 'Gathering' : 'Crafting' }}</small>
+            </span>
+            <span class="chevron">›</span>
+          </button>
+        }
+      </div>
+      <div class="sidebar-note">
+        <span class="note-icon">ⓘ</span>
+        <p>Choose a profession to browse its recipes. Your crafting list stays available as you switch professions.</p>
+      </div>
+    </aside>
+
+    <section class="recipe-panel panel">
+      <div class="section-header">
+        <div>
+          <div class="eyebrow">RECIPE LIBRARY</div>
+          <h1>{{ selectedProfession()?.name ?? 'Recipes' }}</h1>
+          <p class="muted">Browse recipes by category and add them to your crafting list.</p>
+        </div>
+        <div class="recipe-count">{{ professionRecipes().length }} recipes</div>
+      </div>
+
+      <label class="search-box">
+        <span class="search-icon">⌕</span>
+        <input type="search" placeholder="Search recipes or categories..." [ngModel]="searchTerm()"
+          (ngModelChange)="searchTerm.set($event)">
+        <kbd>⌘ K</kbd>
+      </label>
+
+      @if (groupedRecipes().length === 0) {
+        <div class="empty-state compact">
+          <div class="empty-symbol">⌕</div>
+          <strong>No recipes found</strong>
+          <span>Try another search term.</span>
+        </div>
+      } @else {
+        <div class="recipe-groups">
+          @for (group of groupedRecipes(); track group[0]) {
+            <section class="recipe-group">
+              <div class="category-heading">
+                <span>{{ group[0] }}</span>
+                <span class="category-rule"></span>
+                <span class="category-count">{{ group[1].length }}</span>
+              </div>
+              @for (recipe of group[1]; track recipe.id) {
+                <article class="recipe-row">
+                  <div class="recipe-symbol">⚒</div>
+                  <div class="recipe-info">
+                    <strong>{{ recipe.name }}</strong>
+                    <div class="recipe-meta">
+                      <span>Yield {{ recipe.yield.min === recipe.yield.max ? recipe.yield.min : recipe.yield.min + '–' + recipe.yield.max }}</span>
+                      <span class="meta-separator">·</span>
+                      <span>{{ recipe.materials.length }} ingredients</span>
+                    </div>
+                  </div>
+                  <button class="add-button" (click)="addRecipe(recipe)" [attr.aria-label]="'Add ' + recipe.name">＋ <span>Add</span></button>
+                </article>
+              }
+            </section>
+          }
+        </div>
+      }
+    </section>
+
+    <aside class="crafting-panel panel">
+      <div class="crafting-header">
+        <div>
+          <div class="eyebrow">YOUR PLAN</div>
+          <h2>Crafting List <span class="list-count">{{ craftingList.selections().length }}</span></h2>
+        </div>
+        @if (craftingList.selections().length > 0) {
+          <button class="text-button danger-text" (click)="showClearConfirmation.set(true)">Clear all</button>
+        }
+      </div>
+
+      @if (showClearConfirmation()) {
+        <div class="confirm-banner">
+          <span>Clear your entire crafting list?</span>
+          <div>
+            <button class="mini-button" (click)="showClearConfirmation.set(false)">Cancel</button>
+            <button class="mini-button confirm-danger" (click)="clearAll()">Clear list</button>
+          </div>
+        </div>
+      }
+
+      @if (selectedRecipes().length === 0) {
+        <div class="empty-state list-empty">
+          <div class="empty-anvil">⚒</div>
+          <strong>Your list is waiting</strong>
+          <span>Add recipes from the library to calculate everything you need.</span>
+        </div>
+      } @else {
+        <div class="final-recipes">
+          <div class="subsection-title"><span class="section-icon">✦</span> Final crafts</div>
+          @for (item of selectedRecipes(); track item.recipe.id) {
+            <div class="selected-recipe">
+              <div class="selected-recipe-info">
+                <strong>{{ item.recipe.name }}</strong>
+                <small>{{ professionName(item.recipe.professionId) }}</small>
+              </div>
+              <input class="quantity-input" type="number" min="1" step="1" [value]="item.selection.quantity"
+                [attr.aria-label]="'Quantity for ' + item.recipe.name"
+                (change)="updateQuantity(item.recipe.id, $any($event.target).value)">
+              <button class="remove-button" (click)="craftingList.remove(item.recipe.id)" aria-label="Remove recipe">×</button>
+            </div>
+          }
+        </div>
+
+        @if (craftingList.calculation().error; as calculationError) {
+          <div class="error-banner">{{ calculationError }}</div>
+        } @else {
+          @if (craftingList.calculation().preCrafts.length > 0) {
+            <div class="requirements-section">
+              <div class="subsection-title"><span class="section-icon">↻</span> Pre-crafts <span class="subsection-count">{{ craftingList.calculation().preCrafts.length }}</span></div>
+              <p class="section-hint">Intermediate recipes, ordered by crafting dependency.</p>
+              @for (item of craftingList.calculation().preCrafts; track item.recipe.id) {
+                <div class="requirement-row">
+                  <div class="requirement-main">
+                    <strong>{{ item.recipe.name }}</strong>
+                    <small>{{ item.profession.name }}</small>
+                  </div>
+                  <span class="requirement-quantity">{{ formatRange(item.quantity) }}</span>
+                </div>
+              }
+            </div>
+          }
+
+          <div class="requirements-section materials-section">
+            <div class="subsection-title"><span class="section-icon">◈</span> Materials <span class="subsection-count">{{ craftingList.calculation().materials.length }}</span></div>
+            <p class="section-hint">Total raw materials for all selected crafts.</p>
+            @for (item of craftingList.calculation().materials; track item.material.id) {
+              <div class="material-row">
+                <div class="requirement-main">
+                  <strong>{{ item.material.name }}</strong>
+                  <div class="source-list">
+                    @if (item.material.sources.length === 0) {
+                      <span class="source-tag unknown">Source not configured</span>
+                    } @else {
+                      @for (source of item.material.sources; track $index) {
+                        <span class="source-tag" [class.gather]="source.type === 'profession'" [class.drop]="source.type === 'drop'" [class.vendor]="source.type === 'vendor'">{{ sourceLabel(source) }}</span>
+                      }
+                    }
+                  </div>
+                </div>
+                <span class="requirement-quantity">{{ formatRange(item.quantity) }}</span>
+              </div>
+            } @empty {
+              <div class="no-materials">No raw materials required.</div>
+            }
+          </div>
+        }
+      }
+      <div class="panel-footer">
+        <span class="footer-check">✓</span>
+        Crafting list automatically saves on this device.
+      </div>
+    </aside>
+  </main>
+  <footer class="app-footer">
+    <span>CRAFTING HELPER</span>
+    <span>Plan smarter. Craft better.</span>
+  </footer>
+</div>

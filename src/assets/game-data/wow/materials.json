@@ -1,0 +1,239 @@
+[
+  {
+    "id": "coarse-stone",
+    "name": "Coarse Stone",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "copper-ore",
+    "name": "Copper Ore",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "tin-ore",
+    "name": "Tin Ore",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "silver-ore",
+    "name": "Silver Ore",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "pristine-leather",
+    "name": "Pristine Leather",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
+    "id": "small-lustrous-pearl",
+    "name": "Small Lustrous Pearl",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "rough-stone",
+    "name": "Rough Stone",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "light-leather",
+    "name": "Light Leather",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
+    "id": "medium-leather",
+    "name": "Medium Leather",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
+    "id": "peacebloom",
+    "name": "Peacebloom",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "herbalism"
+      }
+    ]
+  },
+  {
+    "id": "silverleaf",
+    "name": "Silverleaf",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "herbalism"
+      }
+    ]
+  },
+  {
+    "id": "strange-dust",
+    "name": "Strange Dust",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "enchanting"
+      }
+    ]
+  },
+  {
+    "id": "raw-brilliant-smallfish",
+    "name": "Raw Brilliant Smallfish",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "fishing"
+      }
+    ]
+  },
+  {
+    "id": "mystery-meat",
+    "name": "Mystery Meat",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "heavy-kodo-meat",
+    "name": "Heavy Kodo Meat",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "soothing-spices",
+    "name": "Soothing Spices",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "linen-cloth",
+    "name": "Linen Cloth",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "silk-cloth",
+    "name": "Silk Cloth",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "refreshing-spring-water",
+    "name": "Refreshing Spring Water",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "simple-wood",
+    "name": "Simple Wood",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "fine-thread",
+    "name": "Fine Thread",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "coarse-thread",
+    "name": "Coarse Thread",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "slimy-murloc-scale",
+    "name": "Slimy Murloc Scale",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "empty-vial",
+    "name": "Empty Vial",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "weak-flux",
+    "name": "Weak Flux",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  }
+]
