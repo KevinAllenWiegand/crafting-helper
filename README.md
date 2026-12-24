@@ -21,6 +21,12 @@ Open the local URL printed by Angular CLI (normally http://localhost:4200).
 
 Use `npm install` instead of `npm ci` only when intentionally adding or updating dependencies.
 
+### VS Code
+
+Open this folder in VS Code, then select **Run and Debug** and choose **Debug Crafting Helper**. VS Code starts the Angular development server and launches Chrome for debugging.
+
+The **Debug add-material** and **Debug add-recipe** configurations run their corresponding Node.js scripts with prompts for the required values. They use the `wow` game folder by default.
+
 ## Production build
 
 ```bash

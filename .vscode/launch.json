@@ -1,0 +1,98 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Crafting Helper",
+      "type": "pwa-chrome",
+      "request": "launch",
+      "url": "http://localhost:4200",
+      "webRoot": "${workspaceFolder}",
+      "sourceMaps": true,
+      "preLaunchTask": "npm: start"
+    },
+    {
+      "name": "Debug add-material",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/add-material.js",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "--game",
+        "wow",
+        "--name",
+        "${input:materialName}",
+        "--source",
+        "${input:materialSources}"
+      ]
+    },
+    {
+      "name": "Debug add-recipe",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/scripts/add-recipe.js",
+      "cwd": "${workspaceFolder}",
+      "args": [
+        "--game",
+        "wow",
+        "--professionId",
+        "${input:professionId}",
+        "--name",
+        "${input:recipeName}",
+        "--category",
+        "${input:recipeCategory}",
+        "--minYield",
+        "${input:minYield}",
+        "--maxYield",
+        "${input:maxYield}",
+        "--materials",
+        "${input:recipeMaterials}"
+      ]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "materialName",
+      "type": "promptString",
+      "description": "Material name"
+    },
+    {
+      "id": "materialSources",
+      "type": "promptString",
+      "description": "Material sources (for example: drop, profession:mining)",
+      "default": "drop"
+    },
+    {
+      "id": "professionId",
+      "type": "promptString",
+      "description": "Profession ID",
+      "default": "blacksmithing"
+    },
+    {
+      "id": "recipeName",
+      "type": "promptString",
+      "description": "Recipe name"
+    },
+    {
+      "id": "recipeCategory",
+      "type": "promptString",
+      "description": "Recipe category"
+    },
+    {
+      "id": "minYield",
+      "type": "promptString",
+      "description": "Minimum yield",
+      "default": "1"
+    },
+    {
+      "id": "maxYield",
+      "type": "promptString",
+      "description": "Maximum yield",
+      "default": "1"
+    },
+    {
+      "id": "recipeMaterials",
+      "type": "promptString",
+      "description": "Recipe materials (for example: 1 Copper Ore, 1 Tin Ore)"
+    }
+  ]
+}
