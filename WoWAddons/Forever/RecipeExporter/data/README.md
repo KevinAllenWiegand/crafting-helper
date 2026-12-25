@@ -26,5 +26,5 @@
 Run the conversion script with Node.js:
 
 ```bash
-node ConvertToJson.js
+node convert.js
 ```

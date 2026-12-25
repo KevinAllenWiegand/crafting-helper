@@ -170,7 +170,7 @@ try {
         if (gatherMap.has(mat.name)) {
           return {
             ...mat,
-            source: 'gather',
+            source: 'gathering',
             gatherSkill: gatherMap.get(mat.name)
           };
         }
