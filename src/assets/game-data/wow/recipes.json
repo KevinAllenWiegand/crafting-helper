@@ -24,6 +24,158 @@
     ]
   },
   {
+    "id": "arclight-spanner",
+    "professionId": "engineering",
+    "name": "Arclight Spanner",
+    "category": "Parts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "azure-silk-cloak",
+    "professionId": "tailoring",
+    "name": "Azure Silk Cloak",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "blue-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "baked-salmon",
+    "professionId": "cooking",
+    "name": "Baked Salmon",
+    "category": "Spell Damage Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "raw-whitescale-salmon",
+        "quantity": 1
+      },
+      {
+        "materialId": "soothing-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "barbaric-gloves",
+    "professionId": "leatherworking",
+    "name": "Barbaric Gloves",
+    "category": "Leather Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "large-fang",
+        "quantity": 2
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "barbaric-harness",
+    "professionId": "leatherworking",
+    "name": "Barbaric Harness",
+    "category": "Leather Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 14
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      },
+      {
+        "materialId": "iron-buckle",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "barbaric-shoulders",
+    "professionId": "leatherworking",
+    "name": "Barbaric Shoulders",
+    "category": "Leather Pauldrons",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "cured-heavy-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "barbecued-buzzard-wing",
+    "professionId": "cooking",
+    "name": "Barbecued Buzzard Wing",
+    "category": "Intellect Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "buzzard-wing",
+        "quantity": 1
+      },
+      {
+        "materialId": "hot-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
     "id": "basic-campfire",
     "professionId": "cooking",
     "name": "Basic Campfire",
@@ -35,6 +187,142 @@
     "materials": [
       {
         "materialId": "simple-wood",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "big-voodoo-mask",
+    "professionId": "leatherworking",
+    "name": "Big Voodoo Mask",
+    "category": "Leather Helmets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "flask-of-mojo",
+        "quantity": 6
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "black-mageweave-gloves",
+    "professionId": "tailoring",
+    "name": "Black Mageweave Gloves",
+    "category": "Gloves",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 2
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "black-whelp-slippers",
+    "professionId": "leatherworking",
+    "name": "Black Whelp Slippers",
+    "category": "Leather Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 12
+      },
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "black-whelp-scale",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "blackmouth-oil",
+    "professionId": "alchemy",
+    "name": "Blackmouth Oil",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "oily-blackmouth",
+        "quantity": 2
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "blood-sausage",
+    "professionId": "cooking",
+    "name": "Blood Sausage",
+    "category": "Strength Food",
+    "yield": {
+      "min": 2,
+      "max": 2
+    },
+    "materials": [
+      {
+        "materialId": "bear-meat",
+        "quantity": 1
+      },
+      {
+        "materialId": "boar-intestines",
+        "quantity": 1
+      },
+      {
+        "materialId": "spider-ichor",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "blue-linen-vest",
+    "professionId": "tailoring",
+    "name": "Blue Linen Vest",
+    "category": "Robes and Vests",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-linen-cloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 1
+      },
+      {
+        "materialId": "blue-dye",
         "quantity": 1
       }
     ]
@@ -56,6 +344,38 @@
     ]
   },
   {
+    "id": "bolt-of-mageweave",
+    "professionId": "tailoring",
+    "name": "Bolt of Mageweave",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "mageweave-cloth",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "id": "bolt-of-runecloth",
+    "professionId": "tailoring",
+    "name": "Bolt of Runecloth",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "runecloth",
+        "quantity": 5
+      }
+    ]
+  },
+  {
     "id": "bolt-of-silk-cloth",
     "professionId": "tailoring",
     "name": "Bolt of Silk Cloth",
@@ -68,6 +388,86 @@
       {
         "materialId": "silk-cloth",
         "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "bolt-of-woolen-cloth",
+    "professionId": "tailoring",
+    "name": "Bolt of Woolen Cloth",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "wool-cloth",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "brawler-s-leather-hood",
+    "professionId": "leatherworking",
+    "name": "Brawler's Leather Hood",
+    "category": "Leather Helmets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "cured-medium-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "pristine-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      },
+      {
+        "materialId": "shadowgem",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "brilliant-smallfish",
+    "professionId": "cooking",
+    "name": "Brilliant Smallfish",
+    "category": "Attack Power Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "raw-brilliant-smallfish",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "bristle-whisker-catfish",
+    "professionId": "cooking",
+    "name": "Bristle Whisker Catfish",
+    "category": "Fisherman's Delights",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "raw-bristle-whisker-catfish",
+        "quantity": 1
       }
     ]
   },
@@ -87,6 +487,70 @@
       },
       {
         "materialId": "tin-ore",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "bronze-tube",
+    "professionId": "engineering",
+    "name": "Bronze Tube",
+    "category": "Parts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 2
+      },
+      {
+        "materialId": "weak-flux",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "bronze-warhammer",
+    "professionId": "blacksmithing",
+    "name": "Bronze Warhammer",
+    "category": "Two-Handed Maces",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 8
+      },
+      {
+        "materialId": "strong-flux",
+        "quantity": 1
+      },
+      {
+        "materialId": "medium-leather",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "brown-linen-shirt",
+    "professionId": "tailoring",
+    "name": "Brown Linen Shirt",
+    "category": "Shirts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-linen-cloth",
+        "quantity": 1
+      },
+      {
+        "materialId": "coarse-thread",
         "quantity": 1
       }
     ]
@@ -128,6 +592,58 @@
     ]
   },
   {
+    "id": "cerulean-dye",
+    "professionId": "alchemy",
+    "name": "Cerulean Dye",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "frilled-lichen",
+        "quantity": 2
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "charred-wolf-meat",
+    "professionId": "cooking",
+    "name": "Charred Wolf Meat",
+    "category": "Everyday Meals",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "stringy-wolf-meat",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "coarse-blasting-powder",
+    "professionId": "engineering",
+    "name": "Coarse Blasting Powder",
+    "category": "Parts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "coarse-stone",
+        "quantity": 1
+      }
+    ]
+  },
+  {
     "id": "coarse-grinding-stone",
     "professionId": "blacksmithing",
     "name": "Coarse Grinding Stone",
@@ -140,6 +656,30 @@
       {
         "materialId": "coarse-stone",
         "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "colorful-kilt",
+    "professionId": "tailoring",
+    "name": "Colorful Kilt",
+    "category": "Leggings",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 5
+      },
+      {
+        "materialId": "red-dye",
+        "quantity": 3
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
       }
     ]
   },
@@ -168,6 +708,30 @@
     ]
   },
   {
+    "id": "copper-axe",
+    "professionId": "blacksmithing",
+    "name": "Copper Axe",
+    "category": "One-Handed Axes",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 6
+      },
+      {
+        "materialId": "weak-flux",
+        "quantity": 1
+      },
+      {
+        "materialId": "linen-cloth",
+        "quantity": 2
+      }
+    ]
+  },
+  {
     "id": "copper-bar",
     "professionId": "mining",
     "name": "Copper Bar",
@@ -179,6 +743,162 @@
     "materials": [
       {
         "materialId": "copper-ore",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "copper-bracers",
+    "professionId": "blacksmithing",
+    "name": "Copper Bracers",
+    "category": "Mail Bracers",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "copper-chain-belt",
+    "professionId": "blacksmithing",
+    "name": "Copper Chain Belt",
+    "category": "Mail Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "copper-chain-boots",
+    "professionId": "blacksmithing",
+    "name": "Copper Chain Boots",
+    "category": "Mail Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "id": "copper-chain-pants",
+    "professionId": "blacksmithing",
+    "name": "Copper Chain Pants",
+    "category": "Mail Legguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "copper-chain-vest",
+    "professionId": "blacksmithing",
+    "name": "Copper Chain Vest",
+    "category": "Mail Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 8
+      },
+      {
+        "materialId": "malachite",
+        "quantity": 1
+      },
+      {
+        "materialId": "rough-grinding-stone",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "copper-claymore",
+    "professionId": "blacksmithing",
+    "name": "Copper Claymore",
+    "category": "Two-Handed Swords",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 10
+      },
+      {
+        "materialId": "weak-flux",
+        "quantity": 2
+      },
+      {
+        "materialId": "rough-grinding-stone",
+        "quantity": 1
+      },
+      {
+        "materialId": "light-leather",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "copper-modulator",
+    "professionId": "engineering",
+    "name": "Copper Modulator",
+    "category": "Parts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "handful-of-copper-bolts",
+        "quantity": 2
+      },
+      {
+        "materialId": "copper-bar",
+        "quantity": 1
+      },
+      {
+        "materialId": "linen-cloth",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "copper-rod",
+    "professionId": "blacksmithing",
+    "name": "Copper Rod",
+    "category": "Inert Enchanting Rods",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
         "quantity": 1
       }
     ]
@@ -200,6 +920,1270 @@
       {
         "materialId": "weak-flux",
         "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "crafted-light-shot",
+    "professionId": "engineering",
+    "name": "Crafted Light Shot",
+    "category": "Ammunition",
+    "yield": {
+      "min": 200,
+      "max": 200
+    },
+    "materials": [
+      {
+        "materialId": "rough-blasting-powder",
+        "quantity": 1
+      },
+      {
+        "materialId": "copper-bar",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "crimson-silk-vest",
+    "professionId": "tailoring",
+    "name": "Crimson Silk Vest",
+    "category": "Robes and Vests",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 4
+      },
+      {
+        "materialId": "red-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "crocolisk-gumbo",
+    "professionId": "cooking",
+    "name": "Crocolisk Gumbo",
+    "category": "Agility Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "tender-crocolisk-meat",
+        "quantity": 1
+      },
+      {
+        "materialId": "hot-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "crocolisk-steak",
+    "professionId": "cooking",
+    "name": "Crocolisk Steak",
+    "category": "Agility Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "crocolisk-meat",
+        "quantity": 1
+      },
+      {
+        "materialId": "mild-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "crusader-s-chain-belt",
+    "professionId": "blacksmithing",
+    "name": "Crusader's Chain Belt",
+    "category": "Mail Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 12
+      },
+      {
+        "materialId": "rough-grinding-stone",
+        "quantity": 4
+      },
+      {
+        "materialId": "pristine-leather",
+        "quantity": 2
+      },
+      {
+        "materialId": "lesser-magic-essence",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "crusader-s-silvered-chain-shirt",
+    "professionId": "blacksmithing",
+    "name": "Crusader's Silvered Chain Shirt",
+    "category": "Mail Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 20
+      },
+      {
+        "materialId": "coarse-grinding-stone",
+        "quantity": 6
+      },
+      {
+        "materialId": "silver-bar",
+        "quantity": 5
+      },
+      {
+        "materialId": "pristine-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "lesser-magic-essence",
+        "quantity": 8
+      }
+    ]
+  },
+  {
+    "id": "cured-heavy-hide",
+    "professionId": "leatherworking",
+    "name": "Cured Heavy Hide",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "salt",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "cured-light-hide",
+    "professionId": "leatherworking",
+    "name": "Cured Light Hide",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "salt",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "cured-medium-hide",
+    "professionId": "leatherworking",
+    "name": "Cured Medium Hide",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "salt",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "cured-thick-hide",
+    "professionId": "leatherworking",
+    "name": "Cured Thick Hide",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "deeprock-salt",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "curiously-tasty-omelet",
+    "professionId": "cooking",
+    "name": "Curiously Tasty Omelet",
+    "category": "Stamina Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "raptor-egg",
+        "quantity": 1
+      },
+      {
+        "materialId": "hot-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "dark-leather-belt",
+    "professionId": "leatherworking",
+    "name": "Dark Leather Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "fine-leather-belt",
+        "quantity": 1
+      },
+      {
+        "materialId": "cured-medium-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      },
+      {
+        "materialId": "gray-dye",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "dark-leather-boots",
+    "professionId": "leatherworking",
+    "name": "Dark Leather Boots",
+    "category": "Leather Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 24
+      },
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "gray-dye",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "dark-leather-cloak",
+    "professionId": "leatherworking",
+    "name": "Dark Leather Cloak",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      },
+      {
+        "materialId": "gray-dye",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "dark-leather-pants",
+    "professionId": "leatherworking",
+    "name": "Dark Leather Pants",
+    "category": "Leather Legguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 12
+      },
+      {
+        "materialId": "gray-dye",
+        "quantity": 1
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "deadly-bronze-poniard",
+    "professionId": "blacksmithing",
+    "name": "Deadly Bronze Poniard",
+    "category": "Daggers",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 4
+      },
+      {
+        "materialId": "strong-flux",
+        "quantity": 1
+      },
+      {
+        "materialId": "swiftness-potion",
+        "quantity": 1
+      },
+      {
+        "materialId": "shadowgem",
+        "quantity": 2
+      },
+      {
+        "materialId": "coarse-grinding-stone",
+        "quantity": 2
+      },
+      {
+        "materialId": "medium-leather",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "defender-s-leather-pants",
+    "professionId": "leatherworking",
+    "name": "Defender's Leather Pants",
+    "category": "Leather Legguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 4
+      },
+      {
+        "materialId": "elixir-of-minor-fortitude",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "deviate-scale-belt",
+    "professionId": "leatherworking",
+    "name": "Deviate Scale Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "perfect-deviate-scale",
+        "quantity": 10
+      },
+      {
+        "materialId": "deviate-scale",
+        "quantity": 10
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "deviate-scale-cloak",
+    "professionId": "leatherworking",
+    "name": "Deviate Scale Cloak",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "deviate-scale",
+        "quantity": 8
+      },
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "deviate-scale-gloves",
+    "professionId": "leatherworking",
+    "name": "Deviate Scale Gloves",
+    "category": "Leather Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "perfect-deviate-scale",
+        "quantity": 2
+      },
+      {
+        "materialId": "deviate-scale",
+        "quantity": 6
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "double-stitched-woolen-shoulders",
+    "professionId": "tailoring",
+    "name": "Double-stitched Woolen Shoulders",
+    "category": "Spaulders",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "draught-of-water-breathing",
+    "professionId": "alchemy",
+    "name": "Draught of Water Breathing",
+    "category": "Draughts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "stranglekelp",
+        "quantity": 1
+      },
+      {
+        "materialId": "blackmouth-oil",
+        "quantity": 2
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "dreamweave-vest",
+    "professionId": "tailoring",
+    "name": "Dreamweave Vest",
+    "category": "Robes and Vests",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 6
+      },
+      {
+        "materialId": "wildvine",
+        "quantity": 6
+      },
+      {
+        "materialId": "heart-of-the-wild",
+        "quantity": 2
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "dusky-belt",
+    "professionId": "leatherworking",
+    "name": "Dusky Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 10
+      },
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 2
+      },
+      {
+        "materialId": "black-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "iron-buckle",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "dusky-bracers",
+    "professionId": "leatherworking",
+    "name": "Dusky Bracers",
+    "category": "Leather Bracers",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 16
+      },
+      {
+        "materialId": "black-dye",
+        "quantity": 1
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "dusky-leather-armor",
+    "professionId": "leatherworking",
+    "name": "Dusky Leather Armor",
+    "category": "Leather Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 10
+      },
+      {
+        "materialId": "shadow-oil",
+        "quantity": 1
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "dusky-leather-leggings",
+    "professionId": "leatherworking",
+    "name": "Dusky Leather Leggings",
+    "category": "Leather Legguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 10
+      },
+      {
+        "materialId": "black-dye",
+        "quantity": 1
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "dust-to-motes",
+    "professionId": "enchanting",
+    "name": "Dust to Motes",
+    "category": "Reagents",
+    "yield": {
+      "min": 3,
+      "max": 3
+    },
+    "materials": [
+      {
+        "materialId": "strange-dust",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "earthen-silk-shoulders",
+    "professionId": "tailoring",
+    "name": "Earthen Silk Shoulders",
+    "category": "Spaulders",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 6
+      },
+      {
+        "materialId": "elemental-earth",
+        "quantity": 2
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "egg-nog",
+    "professionId": "cooking",
+    "name": "Egg Nog",
+    "category": "Winter Veil Treats",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "small-egg",
+        "quantity": 1
+      },
+      {
+        "materialId": "ice-cold-milk",
+        "quantity": 1
+      },
+      {
+        "materialId": "holiday-spirits",
+        "quantity": 1
+      },
+      {
+        "materialId": "holiday-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "elixir-of-fire-power",
+    "professionId": "alchemy",
+    "name": "Elixir of Fire Power",
+    "category": "Elixirs",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "fire-oil",
+        "quantity": 2
+      },
+      {
+        "materialId": "kingsblood",
+        "quantity": 1
+      },
+      {
+        "materialId": "leaded-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "elixir-of-minor-agility",
+    "professionId": "alchemy",
+    "name": "Elixir of Minor Agility",
+    "category": "Elixirs",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "swiftthistle",
+        "quantity": 1
+      },
+      {
+        "materialId": "silverleaf",
+        "quantity": 1
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "elixir-of-minor-defense",
+    "professionId": "alchemy",
+    "name": "Elixir of Minor Defense",
+    "category": "Elixirs",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "silverleaf",
+        "quantity": 1
+      },
+      {
+        "materialId": "peacebloom",
+        "quantity": 1
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "elixir-of-minor-force",
+    "professionId": "alchemy",
+    "name": "Elixir of Minor Force",
+    "category": "Elixirs",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "silverleaf",
+        "quantity": 1
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "elixir-of-minor-fortitude",
+    "professionId": "alchemy",
+    "name": "Elixir of Minor Fortitude",
+    "category": "Elixirs",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "earthroot",
+        "quantity": 2
+      },
+      {
+        "materialId": "peacebloom",
+        "quantity": 1
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "elixir-of-wisdom",
+    "professionId": "alchemy",
+    "name": "Elixir of Wisdom",
+    "category": "Elixirs",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "mageroyal",
+        "quantity": 1
+      },
+      {
+        "materialId": "briarthorn",
+        "quantity": 2
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "embossed-leather-boots",
+    "professionId": "leatherworking",
+    "name": "Embossed Leather Boots",
+    "category": "Leather Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "id": "embossed-leather-cloak",
+    "professionId": "leatherworking",
+    "name": "Embossed Leather Cloak",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 5
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "embossed-leather-gloves",
+    "professionId": "leatherworking",
+    "name": "Embossed Leather Gloves",
+    "category": "Leather Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 3
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "embossed-leather-pants",
+    "professionId": "leatherworking",
+    "name": "Embossed Leather Pants",
+    "category": "Leather Legguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "light-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "embossed-leather-vest",
+    "professionId": "leatherworking",
+    "name": "Embossed Leather Vest",
+    "category": "Leather Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "enchant-boots-lesser-agility",
+    "professionId": "enchanting",
+    "name": "Enchant Boots - Lesser Agility",
+    "category": "Boots Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "soul-dust",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "enchant-boots-lesser-spirit",
+    "professionId": "enchanting",
+    "name": "Enchant Boots - Lesser Spirit",
+    "category": "Boots Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "lesser-mystic-essence",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "enchant-boots-minor-stamina",
+    "professionId": "enchanting",
+    "name": "Enchant Boots - Minor Stamina",
+    "category": "Boots Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "strange-dust",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "enchant-bracer-inferior-stamina",
+    "professionId": "enchanting",
+    "name": "Enchant Bracer - Inferior Stamina",
+    "category": "Bracer Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "mote-of-magic",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "enchant-bracer-lesser-stamina",
+    "professionId": "enchanting",
+    "name": "Enchant Bracer - Lesser Stamina",
+    "category": "Bracer Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "soul-dust",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "enchant-bracer-minor-deflect",
+    "professionId": "enchanting",
+    "name": "Enchant Bracer - Minor Deflect",
+    "category": "Bracer Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "lesser-magic-essence",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "enchant-bracer-minor-stamina",
+    "professionId": "enchanting",
+    "name": "Enchant Bracer - Minor Stamina",
+    "category": "Bracer Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "strange-dust",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "enchant-bracer-minor-strength",
+    "professionId": "enchanting",
+    "name": "Enchant Bracer - Minor Strength",
+    "category": "Bracer Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "strange-dust",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "enchant-chest-greater-intellect",
+    "professionId": "enchanting",
+    "name": "Enchant Chest - Greater Intellect",
+    "category": "Chest Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "lesser-mystic-essence",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "enchant-chest-inferior-stamina",
+    "professionId": "enchanting",
+    "name": "Enchant Chest - Inferior Stamina",
+    "category": "Chest Enchants",
+    "yield": {
+      "min": 2,
+      "max": 2
+    },
+    "materials": [
+      {
+        "materialId": "strange-dust",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "enchant-cloak-lesser-shadow-resistance",
+    "professionId": "enchanting",
+    "name": "Enchant Cloak - Lesser Shadow Resistance",
+    "category": "Cloak Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "lesser-astral-essence",
+        "quantity": 1
+      },
+      {
+        "materialId": "shadow-protection-potion",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "enchant-cloak-minor-agility",
+    "professionId": "enchanting",
+    "name": "Enchant Cloak - Minor Agility",
+    "category": "Cloak Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "lesser-astral-essence",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "enchant-cloak-minor-protection",
+    "professionId": "enchanting",
+    "name": "Enchant Cloak - Minor Protection",
+    "category": "Cloak Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "strange-dust",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "enchant-gloves-advanced-mining",
+    "professionId": "enchanting",
+    "name": "Enchant Gloves - Advanced Mining",
+    "category": "Glove Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "vision-dust",
+        "quantity": 2
+      },
+      {
+        "materialId": "truesilver-bar",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "enchant-gloves-mining",
+    "professionId": "enchanting",
+    "name": "Enchant Gloves - Mining",
+    "category": "Glove Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "soul-dust",
+        "quantity": 1
+      },
+      {
+        "materialId": "iron-ore",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "enchant-shield-lesser-protection",
+    "professionId": "enchanting",
+    "name": "Enchant Shield - Lesser Protection",
+    "category": "Shield Enchants",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "strange-dust",
+        "quantity": 1
+      },
+      {
+        "materialId": "small-glimmering-shard",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "enchant-weapon-revelation",
+    "professionId": "enchanting",
+    "name": "Enchant Weapon - Revelation",
+    "category": "Weapon Enchants",
+    "yield": {
+      "min": 10,
+      "max": 10
+    },
+    "materials": [
+      {
+        "materialId": "soul-dust",
+        "quantity": 8
+      },
+      {
+        "materialId": "large-glimmering-shard",
+        "quantity": 6
+      },
+      {
+        "materialId": "greater-astral-essence",
+        "quantity": 2
+      },
+      {
+        "materialId": "cerulean-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "sulfuric-acid",
+        "quantity": 4
       }
     ]
   },
@@ -260,6 +2244,186 @@
       {
         "materialId": "slimy-murloc-scale",
         "quantity": 2
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "filet-of-redgill",
+    "professionId": "cooking",
+    "name": "Filet of Redgill",
+    "category": "Fisherman's Delights",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "raw-redgill",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "filigreed-shining-circlet",
+    "professionId": "tailoring",
+    "name": "Filigreed Shining Circlet",
+    "category": "Hoods",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 8
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 4
+      },
+      {
+        "materialId": "cerulean-dye",
+        "quantity": 1
+      },
+      {
+        "materialId": "pyrite",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "fine-leather-belt",
+    "professionId": "leatherworking",
+    "name": "Fine Leather Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "fine-leather-cloak",
+    "professionId": "leatherworking",
+    "name": "Fine Leather Cloak",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 10
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "fine-leather-gloves",
+    "professionId": "leatherworking",
+    "name": "Fine Leather Gloves",
+    "category": "Leather Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "light-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "fine-leather-pants",
+    "professionId": "leatherworking",
+    "name": "Fine Leather Pants",
+    "category": "Leather Legguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 1
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "fine-leather-tunic",
+    "professionId": "leatherworking",
+    "name": "Fine Leather Tunic",
+    "category": "Leather Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 3
+      },
+      {
+        "materialId": "light-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "fire-oil",
+    "professionId": "alchemy",
+    "name": "Fire Oil",
+    "category": "Reagents",
+    "yield": {
+      "min": 2,
+      "max": 2
+    },
+    "materials": [
+      {
+        "materialId": "firefin-snapper",
+        "quantity": 2
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
       }
     ]
   },
@@ -304,6 +2468,630 @@
     ]
   },
   {
+    "id": "fletcher-s-gloves",
+    "professionId": "leatherworking",
+    "name": "Fletcher's Gloves",
+    "category": "Leather Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "long-tail-feather",
+        "quantity": 4
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "flying-tiger-goggles",
+    "professionId": "engineering",
+    "name": "Flying Tiger Goggles",
+    "category": "Cloth Headgear",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "tigerseye",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "forceful-heavy-armor-kit",
+    "professionId": "leatherworking",
+    "name": "Forceful Heavy Armor Kit",
+    "category": "Armor Kits",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-armor-kit",
+        "quantity": 1
+      },
+      {
+        "materialId": "soul-dust",
+        "quantity": 2
+      },
+      {
+        "materialId": "elixir-of-giant-growth",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "forceful-medium-armor-kit",
+    "professionId": "leatherworking",
+    "name": "Forceful Medium Armor Kit",
+    "category": "Armor Kits",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-armor-kit",
+        "quantity": 1
+      },
+      {
+        "materialId": "strange-dust",
+        "quantity": 2
+      },
+      {
+        "materialId": "elixir-of-minor-strength",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "forceful-thick-armor-kit",
+    "professionId": "leatherworking",
+    "name": "Forceful Thick Armor Kit",
+    "category": "Armor Kits",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-armor-kit",
+        "quantity": 1
+      },
+      {
+        "materialId": "vision-dust",
+        "quantity": 2
+      },
+      {
+        "materialId": "elixir-of-ogre-strength",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "frost-leather-cloak",
+    "professionId": "leatherworking",
+    "name": "Frost Leather Cloak",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "elemental-earth",
+        "quantity": 2
+      },
+      {
+        "materialId": "elemental-water",
+        "quantity": 2
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "frothing-cord",
+    "professionId": "tailoring",
+    "name": "Frothing Cord",
+    "category": "Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 8
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 4
+      },
+      {
+        "materialId": "magenta-dye",
+        "quantity": 3
+      },
+      {
+        "materialId": "cerulean-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "globe-of-water",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "gemmed-copper-gauntlets",
+    "professionId": "blacksmithing",
+    "name": "Gemmed Copper Gauntlets",
+    "category": "Mail Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 8
+      },
+      {
+        "materialId": "tigerseye",
+        "quantity": 1
+      },
+      {
+        "materialId": "malachite",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "gilded-cord",
+    "professionId": "tailoring",
+    "name": "Gilded Cord",
+    "category": "Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 8
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 4
+      },
+      {
+        "materialId": "magenta-dye",
+        "quantity": 3
+      },
+      {
+        "materialId": "cerulean-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "gold-bar",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "gingerbread-cookie",
+    "professionId": "cooking",
+    "name": "Gingerbread Cookie",
+    "category": "Winter Veil Treats",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "small-egg",
+        "quantity": 1
+      },
+      {
+        "materialId": "holiday-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "gloves-of-meditation",
+    "professionId": "tailoring",
+    "name": "Gloves of Meditation",
+    "category": "Gloves",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 4
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 3
+      },
+      {
+        "materialId": "elixir-of-wisdom",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "golden-iron-destroyer",
+    "professionId": "blacksmithing",
+    "name": "Golden Iron Destroyer",
+    "category": "Two-Handed Maces",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "iron-bar",
+        "quantity": 10
+      },
+      {
+        "materialId": "gold-bar",
+        "quantity": 4
+      },
+      {
+        "materialId": "lesser-moonstone",
+        "quantity": 2
+      },
+      {
+        "materialId": "strong-flux",
+        "quantity": 2
+      },
+      {
+        "materialId": "heavy-leather",
+        "quantity": 2
+      },
+      {
+        "materialId": "heavy-grinding-stone",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "golden-rod",
+    "professionId": "blacksmithing",
+    "name": "Golden Rod",
+    "category": "Inert Enchanting Rods",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "gold-bar",
+        "quantity": 1
+      },
+      {
+        "materialId": "coarse-grinding-stone",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "gooey-spider-cake",
+    "professionId": "cooking",
+    "name": "Gooey Spider Cake",
+    "category": "Stamina Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "gooey-spider-leg",
+        "quantity": 2
+      },
+      {
+        "materialId": "hot-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "goretusk-liver-pie",
+    "professionId": "cooking",
+    "name": "Goretusk Liver Pie",
+    "category": "Strength Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "goretusk-liver",
+        "quantity": 1
+      },
+      {
+        "materialId": "mild-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "gray-leather-boots",
+    "professionId": "leatherworking",
+    "name": "Gray Leather Boots",
+    "category": "Leather Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      },
+      {
+        "materialId": "gray-dye",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "greater-adept-s-robe",
+    "professionId": "tailoring",
+    "name": "Greater Adept's Robe",
+    "category": "Robes and Vests",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 5
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 3
+      },
+      {
+        "materialId": "red-dye",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "greater-discolored-healing-potion",
+    "professionId": "alchemy",
+    "name": "Greater Discolored Healing Potion",
+    "category": "Recovery Potions",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "leaded-vial",
+        "quantity": 1
+      },
+      {
+        "materialId": "kingsblood",
+        "quantity": 1
+      },
+      {
+        "materialId": "murloc-eye",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "green-iron-boots",
+    "professionId": "blacksmithing",
+    "name": "Green Iron Boots",
+    "category": "Mail Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "iron-bar",
+        "quantity": 4
+      },
+      {
+        "materialId": "lesser-moonstone",
+        "quantity": 2
+      },
+      {
+        "materialId": "coarse-grinding-stone",
+        "quantity": 2
+      },
+      {
+        "materialId": "green-dye",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "green-leather-belt",
+    "professionId": "leatherworking",
+    "name": "Green Leather Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "cured-heavy-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "heavy-leather",
+        "quantity": 5
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      },
+      {
+        "materialId": "green-dye",
+        "quantity": 1
+      },
+      {
+        "materialId": "iron-buckle",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "green-leather-bracers",
+    "professionId": "leatherworking",
+    "name": "Green Leather Bracers",
+    "category": "Leather Bracers",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "cured-heavy-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "heavy-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "green-dye",
+        "quantity": 1
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "green-silk-armor",
+    "professionId": "tailoring",
+    "name": "Green Silk Armor",
+    "category": "Robes and Vests",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 5
+      },
+      {
+        "materialId": "green-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "green-silken-shoulders",
+    "professionId": "tailoring",
+    "name": "Green Silken Shoulders",
+    "category": "Spaulders",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 5
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "guardian-gloves",
+    "professionId": "leatherworking",
+    "name": "Guardian Gloves",
+    "category": "Leather Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "cured-heavy-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "guardian-pants",
+    "professionId": "leatherworking",
+    "name": "Guardian Pants",
+    "category": "Leather Legguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 12
+      },
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 2
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
     "id": "handful-of-copper-bolts",
     "professionId": "engineering",
     "name": "Handful of Copper Bolts",
@@ -315,6 +3103,414 @@
     "materials": [
       {
         "materialId": "copper-bar",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "handstitched-leather-belt",
+    "professionId": "leatherworking",
+    "name": "Handstitched Leather Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "handstitched-leather-boots",
+    "professionId": "leatherworking",
+    "name": "Handstitched Leather Boots",
+    "category": "Leather Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 2
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "handstitched-leather-bracers",
+    "professionId": "leatherworking",
+    "name": "Handstitched Leather Bracers",
+    "category": "Leather Bracers",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 2
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "handstitched-leather-cloak",
+    "professionId": "leatherworking",
+    "name": "Handstitched Leather Cloak",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 2
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "handstitched-leather-pants",
+    "professionId": "leatherworking",
+    "name": "Handstitched Leather Pants",
+    "category": "Leather Legguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "handstitched-leather-vest",
+    "professionId": "leatherworking",
+    "name": "Handstitched Leather Vest",
+    "category": "Leather Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 3
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "heavy-armor-kit",
+    "professionId": "leatherworking",
+    "name": "Heavy Armor Kit",
+    "category": "Armor Kits",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 5
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "heavy-copper-maul",
+    "professionId": "blacksmithing",
+    "name": "Heavy Copper Maul",
+    "category": "Two-Handed Maces",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 12
+      },
+      {
+        "materialId": "weak-flux",
+        "quantity": 2
+      },
+      {
+        "materialId": "light-leather",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "heavy-grinding-stone",
+    "professionId": "blacksmithing",
+    "name": "Heavy Grinding Stone",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-stone",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "heavy-leather",
+    "professionId": "leatherworking",
+    "name": "Heavy Leather",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 5
+      }
+    ]
+  },
+  {
+    "id": "heavy-leather-ammo-pouch",
+    "professionId": "leatherworking",
+    "name": "Heavy Leather Ammo Pouch",
+    "category": "Ammo Pouches",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "heavy-quiver",
+    "professionId": "leatherworking",
+    "name": "Heavy Quiver",
+    "category": "Quivers",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "heavy-woolen-cloak",
+    "professionId": "tailoring",
+    "name": "Heavy Woolen Cloak",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      },
+      {
+        "materialId": "small-lustrous-pearl",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "heavy-woolen-gloves",
+    "professionId": "tailoring",
+    "name": "Heavy Woolen Gloves",
+    "category": "Gloves",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "heavy-woolen-pants",
+    "professionId": "tailoring",
+    "name": "Heavy Woolen Pants",
+    "category": "Leggings",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 5
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "herb-baked-egg",
+    "professionId": "cooking",
+    "name": "Herb Baked Egg",
+    "category": "Stamina Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "small-egg",
+        "quantity": 1
+      },
+      {
+        "materialId": "mild-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "herbalist-s-gloves",
+    "professionId": "leatherworking",
+    "name": "Herbalist's Gloves",
+    "category": "Leather Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "kingsblood",
+        "quantity": 4
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "hillman-s-cloak",
+    "professionId": "leatherworking",
+    "name": "Hillman's Cloak",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 5
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "hillman-s-leather-gloves",
+    "professionId": "leatherworking",
+    "name": "Hillman's Leather Gloves",
+    "category": "Leather Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 14
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "hillman-s-shoulders",
+    "professionId": "leatherworking",
+    "name": "Hillman's Shoulders",
+    "category": "Leather Pauldrons",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "cured-medium-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "medium-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "fine-thread",
         "quantity": 1
       }
     ]
@@ -340,6 +3536,222 @@
     ]
   },
   {
+    "id": "invoker-s-cord",
+    "professionId": "tailoring",
+    "name": "Invoker's Cord",
+    "category": "Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "shadowgem",
+        "quantity": 1
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      },
+      {
+        "materialId": "gray-dye",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "ironforge-breastplate",
+    "professionId": "blacksmithing",
+    "name": "Ironforge Breastplate",
+    "category": "Mail Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 16
+      },
+      {
+        "materialId": "tigerseye",
+        "quantity": 2
+      },
+      {
+        "materialId": "rough-grinding-stone",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "lesser-mana-potion",
+    "professionId": "alchemy",
+    "name": "Lesser Mana Potion",
+    "category": "Recovery Potions",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "mageroyal",
+        "quantity": 1
+      },
+      {
+        "materialId": "stranglekelp",
+        "quantity": 1
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "lesser-stoneshield-potion",
+    "professionId": "alchemy",
+    "name": "Lesser Stoneshield Potion",
+    "category": "Potions",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "mithril-ore",
+        "quantity": 1
+      },
+      {
+        "materialId": "goldthorn",
+        "quantity": 1
+      },
+      {
+        "materialId": "leaded-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "light-armor-kit",
+    "professionId": "leatherworking",
+    "name": "Light Armor Kit",
+    "category": "Armor Kits",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "light-leather",
+    "professionId": "leatherworking",
+    "name": "Light Leather",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "ruined-leather-scraps",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "light-leather-bracers",
+    "professionId": "leatherworking",
+    "name": "Light Leather Bracers",
+    "category": "Leather Bracers",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "light-leather-pants",
+    "professionId": "leatherworking",
+    "name": "Light Leather Pants",
+    "category": "Leather Legguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 10
+      },
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "light-leather-quiver",
+    "professionId": "leatherworking",
+    "name": "Light Leather Quiver",
+    "category": "Quivers",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "linen-bag",
+    "professionId": "tailoring",
+    "name": "Linen Bag",
+    "category": "Bags",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-linen-cloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 3
+      }
+    ]
+  },
+  {
     "id": "linen-bandage",
     "professionId": "first-aid",
     "name": "Linen Bandage",
@@ -352,6 +3764,70 @@
       {
         "materialId": "linen-cloth",
         "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "linen-boots",
+    "professionId": "tailoring",
+    "name": "Linen Boots",
+    "category": "Shoes",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-linen-cloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 1
+      },
+      {
+        "materialId": "light-leather",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "linen-cloak",
+    "professionId": "tailoring",
+    "name": "Linen Cloak",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-linen-cloth",
+        "quantity": 1
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "linen-reagent-bag",
+    "professionId": "tailoring",
+    "name": "Linen Reagent Bag",
+    "category": "Specialty Bags",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-linen-cloth",
+        "quantity": 6
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 6
       }
     ]
   },
@@ -376,6 +3852,66 @@
     ]
   },
   {
+    "id": "long-silken-cloak",
+    "professionId": "tailoring",
+    "name": "Long Silken Cloak",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 4
+      },
+      {
+        "materialId": "mana-potion",
+        "quantity": 1
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "longjaw-mud-snapper",
+    "professionId": "cooking",
+    "name": "Longjaw Mud Snapper",
+    "category": "Attack Power Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "raw-longjaw-mud-snapper",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "mageweave-bag",
+    "professionId": "tailoring",
+    "name": "Mageweave Bag",
+    "category": "Bags",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 4
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
     "id": "mana-well",
     "professionId": "alchemy",
     "name": "Mana Well",
@@ -396,6 +3932,678 @@
     ]
   },
   {
+    "id": "mechanical-squirrel",
+    "professionId": "engineering",
+    "name": "Mechanical Squirrel",
+    "category": "Pets and Guardians",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-modulator",
+        "quantity": 1
+      },
+      {
+        "materialId": "handful-of-copper-bolts",
+        "quantity": 1
+      },
+      {
+        "materialId": "copper-bar",
+        "quantity": 1
+      },
+      {
+        "materialId": "malachite",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "medium-armor-kit",
+    "professionId": "leatherworking",
+    "name": "Medium Armor Kit",
+    "category": "Armor Kits",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "medium-leather",
+    "professionId": "leatherworking",
+    "name": "Medium Leather",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "mender-s-leather-belt",
+    "professionId": "leatherworking",
+    "name": "Mender's Leather Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "cured-medium-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "iridescent-pearl",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "minor-arcane-elixir",
+    "professionId": "alchemy",
+    "name": "Minor Arcane Elixir",
+    "category": "Elixirs",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "peacebloom",
+        "quantity": 1
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "minor-discolored-healing-potion",
+    "professionId": "alchemy",
+    "name": "Minor Discolored Healing Potion",
+    "category": "Recovery Potions",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      },
+      {
+        "materialId": "peacebloom",
+        "quantity": 1
+      },
+      {
+        "materialId": "murloc-eye",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "minor-mana-potion",
+    "professionId": "alchemy",
+    "name": "Minor Mana Potion",
+    "category": "Recovery Potions",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "mageroyal",
+        "quantity": 1
+      },
+      {
+        "materialId": "peacebloom",
+        "quantity": 1
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "minor-mender-s-potion",
+    "professionId": "alchemy",
+    "name": "Minor Mender's Potion",
+    "category": "Potions",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "mageroyal",
+        "quantity": 2
+      },
+      {
+        "materialId": "bruiseweed",
+        "quantity": 1
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "minor-spellblasting-potion",
+    "professionId": "alchemy",
+    "name": "Minor Spellblasting Potion",
+    "category": "Potions",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "silverleaf",
+        "quantity": 1
+      },
+      {
+        "materialId": "peacebloom",
+        "quantity": 1
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "moonglow-boots",
+    "professionId": "leatherworking",
+    "name": "Moonglow Boots",
+    "category": "Leather Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 12
+      },
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "small-lustrous-pearl",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "moonglow-vest",
+    "professionId": "leatherworking",
+    "name": "Moonglow Vest",
+    "category": "Leather Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 4
+      },
+      {
+        "materialId": "small-lustrous-pearl",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "murloc-fin-soup",
+    "professionId": "cooking",
+    "name": "Murloc Fin Soup",
+    "category": "Stamina Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "murloc-fin",
+        "quantity": 2
+      },
+      {
+        "materialId": "hot-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "murloc-scale-shoes",
+    "professionId": "leatherworking",
+    "name": "Murloc Scale Shoes",
+    "category": "Leather Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 12
+      },
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "slimy-murloc-scale",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "mystic-heavy-armor-kit",
+    "professionId": "leatherworking",
+    "name": "Mystic Heavy Armor Kit",
+    "category": "Armor Kits",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-armor-kit",
+        "quantity": 1
+      },
+      {
+        "materialId": "soul-dust",
+        "quantity": 2
+      },
+      {
+        "materialId": "lesser-mana-potion",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "mystic-medium-armor-kit",
+    "professionId": "leatherworking",
+    "name": "Mystic Medium Armor Kit",
+    "category": "Armor Kits",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-armor-kit",
+        "quantity": 1
+      },
+      {
+        "materialId": "strange-dust",
+        "quantity": 2
+      },
+      {
+        "materialId": "minor-mana-potion",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "nature-protection-potion",
+    "professionId": "alchemy",
+    "name": "Nature Protection Potion",
+    "category": "Potions",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "liferoot",
+        "quantity": 1
+      },
+      {
+        "materialId": "stranglekelp",
+        "quantity": 1
+      },
+      {
+        "materialId": "leaded-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "nightscape-boots",
+    "professionId": "leatherworking",
+    "name": "Nightscape Boots",
+    "category": "Leather Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 16
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "nightscape-headband",
+    "professionId": "leatherworking",
+    "name": "Nightscape Headband",
+    "category": "Leather Helmets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 5
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "nightscape-pants",
+    "professionId": "leatherworking",
+    "name": "Nightscape Pants",
+    "category": "Leather Legguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 14
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "nightscape-tunic",
+    "professionId": "leatherworking",
+    "name": "Nightscape Tunic",
+    "category": "Leather Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 7
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "nimble-leather-gloves",
+    "professionId": "leatherworking",
+    "name": "Nimble Leather Gloves",
+    "category": "Leather Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "elixir-of-minor-agility",
+        "quantity": 1
+      },
+      {
+        "materialId": "medium-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "novice-arcanist-s-sash",
+    "professionId": "tailoring",
+    "name": "Novice Arcanist's Sash",
+    "category": "Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-linen-cloth",
+        "quantity": 8
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      },
+      {
+        "materialId": "minor-mana-potion",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "novice-s-practice-wand",
+    "professionId": "enchanting",
+    "name": "Novice's Practice Wand",
+    "category": "Wands",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "simple-wood",
+        "quantity": 1
+      },
+      {
+        "materialId": "mote-of-magic",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "patterned-bronze-bracers",
+    "professionId": "blacksmithing",
+    "name": "Patterned Bronze Bracers",
+    "category": "Mail Bracers",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 5
+      },
+      {
+        "materialId": "coarse-grinding-stone",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "pilferer-s-gloves",
+    "professionId": "leatherworking",
+    "name": "Pilferer's Gloves",
+    "category": "Leather Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 10
+      },
+      {
+        "materialId": "lucky-charm",
+        "quantity": 2
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "pristine-circlet",
+    "professionId": "tailoring",
+    "name": "Pristine Circlet",
+    "category": "Hoods",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 6
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 2
+      },
+      {
+        "materialId": "cerulean-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "pristine-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "silver-bar",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "protector-s-chain-shirt",
+    "professionId": "blacksmithing",
+    "name": "Protector's Chain Shirt",
+    "category": "Mail Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 4
+      },
+      {
+        "materialId": "rough-grinding-stone",
+        "quantity": 2
+      },
+      {
+        "materialId": "tigerseye",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "prowler-s-leather-belt",
+    "professionId": "leatherworking",
+    "name": "Prowler's Leather Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "cured-medium-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "jade",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "quickdraw-quiver",
+    "professionId": "leatherworking",
+    "name": "Quickdraw Quiver",
+    "category": "Quivers",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 12
+      },
+      {
+        "materialId": "cured-thick-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "elixir-of-agility",
+        "quantity": 1
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 4
+      }
+    ]
+  },
+  {
     "id": "reagent-bot",
     "professionId": "engineering",
     "name": "Reagent Bot",
@@ -412,6 +4620,674 @@
       {
         "materialId": "copper-tube",
         "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "red-linen-bag",
+    "professionId": "tailoring",
+    "name": "Red Linen Bag",
+    "category": "Bags",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-linen-cloth",
+        "quantity": 4
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      },
+      {
+        "materialId": "red-dye",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "red-mageweave-bag",
+    "professionId": "tailoring",
+    "name": "Red Mageweave Bag",
+    "category": "Bags",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 5
+      },
+      {
+        "materialId": "red-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "red-mageweave-gloves",
+    "professionId": "tailoring",
+    "name": "Red Mageweave Gloves",
+    "category": "Gloves",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 3
+      },
+      {
+        "materialId": "red-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "red-mageweave-headband",
+    "professionId": "tailoring",
+    "name": "Red Mageweave Headband",
+    "category": "Hoods",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 4
+      },
+      {
+        "materialId": "red-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "red-mageweave-pants",
+    "professionId": "tailoring",
+    "name": "Red Mageweave Pants",
+    "category": "Leggings",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 3
+      },
+      {
+        "materialId": "red-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "red-mageweave-shoulders",
+    "professionId": "tailoring",
+    "name": "Red Mageweave Shoulders",
+    "category": "Spaulders",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 4
+      },
+      {
+        "materialId": "red-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "red-mageweave-vest",
+    "professionId": "tailoring",
+    "name": "Red Mageweave Vest",
+    "category": "Robes and Vests",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 3
+      },
+      {
+        "materialId": "red-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "red-whelp-gloves",
+    "professionId": "leatherworking",
+    "name": "Red Whelp Gloves",
+    "category": "Leather Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "red-whelp-scale",
+        "quantity": 6
+      },
+      {
+        "materialId": "medium-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "red-woolen-boots",
+    "professionId": "tailoring",
+    "name": "Red Woolen Boots",
+    "category": "Shoes",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 4
+      },
+      {
+        "materialId": "light-leather",
+        "quantity": 2
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      },
+      {
+        "materialId": "red-dye",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "redridge-goulash",
+    "professionId": "cooking",
+    "name": "Redridge Goulash",
+    "category": "Intellect Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "crisp-spider-meat",
+        "quantity": 1
+      },
+      {
+        "materialId": "tough-condor-meat",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "roasted-boar-meat",
+    "professionId": "cooking",
+    "name": "Roasted Boar Meat",
+    "category": "Strength Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "chunk-of-boar-meat",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "rockscale-cod",
+    "professionId": "cooking",
+    "name": "Rockscale Cod",
+    "category": "Fisherman's Delights",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "raw-rockscale-cod",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "rough-blasting-powder",
+    "professionId": "engineering",
+    "name": "Rough Blasting Powder",
+    "category": "Parts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "rough-stone",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "rough-bronze-leggings",
+    "professionId": "blacksmithing",
+    "name": "Rough Bronze Leggings",
+    "category": "Mail Legguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "rough-copper-bomb",
+    "professionId": "engineering",
+    "name": "Rough Copper Bomb",
+    "category": "Explosives",
+    "yield": {
+      "min": 2,
+      "max": 2
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 1
+      },
+      {
+        "materialId": "handful-of-copper-bolts",
+        "quantity": 1
+      },
+      {
+        "materialId": "rough-blasting-powder",
+        "quantity": 2
+      },
+      {
+        "materialId": "linen-cloth",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "rough-copper-vest",
+    "professionId": "blacksmithing",
+    "name": "Rough Copper Vest",
+    "category": "Mail Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "rough-dynamite",
+    "professionId": "engineering",
+    "name": "Rough Dynamite",
+    "category": "Explosives",
+    "yield": {
+      "min": 2,
+      "max": 2
+    },
+    "materials": [
+      {
+        "materialId": "rough-blasting-powder",
+        "quantity": 1
+      },
+      {
+        "materialId": "linen-cloth",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "rough-grinding-stone",
+    "professionId": "blacksmithing",
+    "name": "Rough Grinding Stone",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "rough-stone",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "rough-sharpening-stone",
+    "professionId": "blacksmithing",
+    "name": "Rough Sharpening Stone",
+    "category": "Weapon Stones",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "rough-stone",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "rough-weightstone",
+    "professionId": "blacksmithing",
+    "name": "Rough Weightstone",
+    "category": "Weapon Stones",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "rough-stone",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "runecloth-belt",
+    "professionId": "tailoring",
+    "name": "Runecloth Belt",
+    "category": "Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-runecloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "rune-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "runecloth-cloak",
+    "professionId": "tailoring",
+    "name": "Runecloth Cloak",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-runecloth",
+        "quantity": 4
+      },
+      {
+        "materialId": "ironweb-spider-silk",
+        "quantity": 1
+      },
+      {
+        "materialId": "rune-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "runecloth-reagent-bag",
+    "professionId": "tailoring",
+    "name": "Runecloth Reagent Bag",
+    "category": "Specialty Bags",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-runecloth",
+        "quantity": 4
+      },
+      {
+        "materialId": "rugged-leather",
+        "quantity": 2
+      },
+      {
+        "materialId": "rune-thread",
+        "quantity": 1
+      },
+      {
+        "materialId": "viridian-dye",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "runed-copper-belt",
+    "professionId": "blacksmithing",
+    "name": "Runed Copper Belt",
+    "category": "Mail Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 10
+      }
+    ]
+  },
+  {
+    "id": "runed-copper-breastplate",
+    "professionId": "blacksmithing",
+    "name": "Runed Copper Breastplate",
+    "category": "Mail Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 12
+      },
+      {
+        "materialId": "shadowgem",
+        "quantity": 1
+      },
+      {
+        "materialId": "rough-grinding-stone",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "runed-copper-gauntlets",
+    "professionId": "blacksmithing",
+    "name": "Runed Copper Gauntlets",
+    "category": "Mail Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 8
+      },
+      {
+        "materialId": "rough-grinding-stone",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "runed-copper-rod",
+    "professionId": "enchanting",
+    "name": "Runed Copper Rod",
+    "category": "Runed Enchanting Rods",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-rod",
+        "quantity": 1
+      },
+      {
+        "materialId": "mote-of-magic",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "runed-golden-rod",
+    "professionId": "enchanting",
+    "name": "Runed Golden Rod",
+    "category": "Runed Enchanting Rods",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "golden-rod",
+        "quantity": 1
+      },
+      {
+        "materialId": "iridescent-pearl",
+        "quantity": 1
+      },
+      {
+        "materialId": "greater-astral-essence",
+        "quantity": 1
+      },
+      {
+        "materialId": "soul-dust",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "runed-silver-rod",
+    "professionId": "enchanting",
+    "name": "Runed Silver Rod",
+    "category": "Runed Enchanting Rods",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "silver-rod",
+        "quantity": 1
+      },
+      {
+        "materialId": "strange-dust",
+        "quantity": 3
+      },
+      {
+        "materialId": "lesser-magic-essence",
+        "quantity": 4
+      },
+      {
+        "materialId": "shadowgem",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "seasoned-wolf-kabob",
+    "professionId": "cooking",
+    "name": "Seasoned Wolf Kabob",
+    "category": "Agility Food",
+    "yield": {
+      "min": 3,
+      "max": 3
+    },
+    "materials": [
+      {
+        "materialId": "lean-wolf-flank",
+        "quantity": 2
+      },
+      {
+        "materialId": "mild-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "shadoweave-mask",
+    "professionId": "tailoring",
+    "name": "Shadoweave Mask",
+    "category": "Hoods",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 2
+      },
+      {
+        "materialId": "shadow-silk",
+        "quantity": 8
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 2
       }
     ]
   },
@@ -452,6 +5328,382 @@
     ]
   },
   {
+    "id": "silvered-bronze-boots",
+    "professionId": "blacksmithing",
+    "name": "Silvered Bronze Boots",
+    "category": "Mail Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 6
+      },
+      {
+        "materialId": "silver-bar",
+        "quantity": 1
+      },
+      {
+        "materialId": "coarse-grinding-stone",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "silvered-bronze-gauntlets",
+    "professionId": "blacksmithing",
+    "name": "Silvered Bronze Gauntlets",
+    "category": "Mail Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 8
+      },
+      {
+        "materialId": "silver-bar",
+        "quantity": 1
+      },
+      {
+        "materialId": "coarse-grinding-stone",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "silvered-bronze-shoulders",
+    "professionId": "blacksmithing",
+    "name": "Silvered Bronze Shoulders",
+    "category": "Mail Pauldrons",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 8
+      },
+      {
+        "materialId": "silver-bar",
+        "quantity": 2
+      },
+      {
+        "materialId": "coarse-grinding-stone",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "simple-kilt",
+    "professionId": "tailoring",
+    "name": "Simple Kilt",
+    "category": "Leggings",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-linen-cloth",
+        "quantity": 4
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "simple-linen-pants",
+    "professionId": "tailoring",
+    "name": "Simple Linen Pants",
+    "category": "Leggings",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-linen-cloth",
+        "quantity": 1
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "skirmisher-s-leather-belt",
+    "professionId": "leatherworking",
+    "name": "Skirmisher's Leather Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "cured-medium-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "citrine",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "skulker-s-leather-belt",
+    "professionId": "leatherworking",
+    "name": "Skulker's Leather Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "cured-medium-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "spider-s-silk",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "skycaller-s-leather-belt",
+    "professionId": "leatherworking",
+    "name": "Skycaller's Leather Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "cured-medium-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "elemental-water",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "small-leather-ammo-pouch",
+    "professionId": "leatherworking",
+    "name": "Small Leather Ammo Pouch",
+    "category": "Ammo Pouches",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 3
+      },
+      {
+        "materialId": "coarse-thread",
+        "quantity": 4
+      }
+    ]
+  },
+  {
+    "id": "small-silk-pack",
+    "professionId": "tailoring",
+    "name": "Small Silk Pack",
+    "category": "Bags",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "heavy-leather",
+        "quantity": 2
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 3
+      }
+    ]
+  },
+  {
+    "id": "smelt-bronze",
+    "professionId": "mining",
+    "name": "Smelt Bronze",
+    "category": "Smelted Bars",
+    "yield": {
+      "min": 2,
+      "max": 2
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 1
+      },
+      {
+        "materialId": "tin-bar",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "smelt-copper",
+    "professionId": "mining",
+    "name": "Smelt Copper",
+    "category": "Smelted Bars",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-ore",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "smelt-iron",
+    "professionId": "mining",
+    "name": "Smelt Iron",
+    "category": "Smelted Bars",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "iron-ore",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "smelt-silver",
+    "professionId": "mining",
+    "name": "Smelt Silver",
+    "category": "Smelted Bars",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "silver-ore",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "smelt-tin",
+    "professionId": "mining",
+    "name": "Smelt Tin",
+    "category": "Smelted Bars",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "tin-ore",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "spiced-wolf-meat",
+    "professionId": "cooking",
+    "name": "Spiced Wolf Meat",
+    "category": "Agility Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "stringy-wolf-meat",
+        "quantity": 1
+      },
+      {
+        "materialId": "mild-spices",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "spider-sausage",
+    "professionId": "cooking",
+    "name": "Spider Sausage",
+    "category": "Everyday Meals",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "white-spider-meat",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "spidersilk-boots",
+    "professionId": "tailoring",
+    "name": "Spidersilk Boots",
+    "category": "Shoes",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 2
+      },
+      {
+        "materialId": "medium-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "spider-s-silk",
+        "quantity": 4
+      },
+      {
+        "materialId": "iridescent-pearl",
+        "quantity": 1
+      }
+    ]
+  },
+  {
     "id": "spinning-wheel",
     "professionId": "tailoring",
     "name": "Spinning Wheel",
@@ -476,10 +5728,458 @@
     ]
   },
   {
-    "id": "veterans-silvered-chain-helm",
+    "id": "spotted-yellowtail",
+    "professionId": "cooking",
+    "name": "Spotted Yellowtail",
+    "category": "Spell Damage Food",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "raw-spotted-yellowtail",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "stalker-s-leather-belt",
+    "professionId": "leatherworking",
+    "name": "Stalker's Leather Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "cured-medium-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "elemental-air",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "standard-scope",
+    "professionId": "engineering",
+    "name": "Standard Scope",
+    "category": "Scopes",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-tube",
+        "quantity": 1
+      },
+      {
+        "materialId": "moss-agate",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "stormrider-s-leather-helm",
+    "professionId": "leatherworking",
+    "name": "Stormrider's Leather Helm",
+    "category": "Leather Helmets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 12
+      },
+      {
+        "materialId": "cured-medium-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "cerulean-dye",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "strange-copper-boots",
+    "professionId": "blacksmithing",
+    "name": "Strange Copper Boots",
+    "category": "Mail Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 2
+      },
+      {
+        "materialId": "strange-dust",
+        "quantity": 4
+      },
+      {
+        "materialId": "light-leather",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "stylish-green-shirt",
+    "professionId": "tailoring",
+    "name": "Stylish Green Shirt",
+    "category": "Shirts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 4
+      },
+      {
+        "materialId": "green-dye",
+        "quantity": 2
+      },
+      {
+        "materialId": "gray-dye",
+        "quantity": 1
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "sulfuric-acid",
+    "professionId": "alchemy",
+    "name": "Sulfuric Acid",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "pyrite",
+        "quantity": 2
+      },
+      {
+        "materialId": "empty-vial",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "thick-armor-kit",
+    "professionId": "leatherworking",
+    "name": "Thick Armor Kit",
+    "category": "Armor Kits",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 5
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "thick-leather",
+    "professionId": "leatherworking",
+    "name": "Thick Leather",
+    "category": "Reagents",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "thick-leather-ammo-pouch",
+    "professionId": "leatherworking",
+    "name": "Thick Leather Ammo Pouch",
+    "category": "Ammo Pouches",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 10
+      },
+      {
+        "materialId": "cured-thick-hide",
+        "quantity": 1
+      },
+      {
+        "materialId": "elixir-of-defense",
+        "quantity": 1
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "tough-scorpid-boots",
+    "professionId": "leatherworking",
+    "name": "Tough Scorpid Boots",
+    "category": "Mail Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 12
+      },
+      {
+        "materialId": "scorpid-scale",
+        "quantity": 12
+      },
+      {
+        "materialId": "silken-thread",
+        "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "toughened-leather-armor",
+    "professionId": "leatherworking",
+    "name": "Toughened Leather Armor",
+    "category": "Leather Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 10
+      },
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "toughened-leather-gloves",
+    "professionId": "leatherworking",
+    "name": "Toughened Leather Gloves",
+    "category": "Leather Gauntlets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "medium-leather",
+        "quantity": 4
+      },
+      {
+        "materialId": "cured-medium-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "elixir-of-lesser-defense",
+        "quantity": 2
+      },
+      {
+        "materialId": "spider-s-silk",
+        "quantity": 2
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "trapper-s-leather-armor",
+    "professionId": "leatherworking",
+    "name": "Trapper's Leather Armor",
+    "category": "Leather Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "light-leather",
+        "quantity": 16
+      },
+      {
+        "materialId": "cured-light-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "deviate-scale",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "truefaith-gloves",
+    "professionId": "tailoring",
+    "name": "Truefaith Gloves",
+    "category": "Gloves",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-silk-cloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "heavy-leather",
+        "quantity": 2
+      },
+      {
+        "materialId": "healing-potion",
+        "quantity": 4
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "turtle-scale-bracers",
+    "professionId": "leatherworking",
+    "name": "Turtle Scale Bracers",
+    "category": "Mail Bracers",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "turtle-scale",
+        "quantity": 12
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "turtle-scale-breastplate",
+    "professionId": "leatherworking",
+    "name": "Turtle Scale Breastplate",
+    "category": "Mail Chestguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 6
+      },
+      {
+        "materialId": "turtle-scale",
+        "quantity": 12
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "turtle-scale-helm",
+    "professionId": "leatherworking",
+    "name": "Turtle Scale Helm",
+    "category": "Mail Helmets",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 14
+      },
+      {
+        "materialId": "turtle-scale",
+        "quantity": 24
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "turtle-scale-leggings",
+    "professionId": "leatherworking",
+    "name": "Turtle Scale Leggings",
+    "category": "Mail Legguards",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "thick-leather",
+        "quantity": 14
+      },
+      {
+        "materialId": "turtle-scale",
+        "quantity": 28
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "veteran-s-silvered-chain-helm",
     "professionId": "blacksmithing",
     "name": "Veteran's Silvered Chain Helm",
-    "category": "Mail Helmet",
+    "category": "Mail Helmets",
     "yield": {
       "min": 1,
       "max": 1
@@ -504,6 +6204,186 @@
       {
         "materialId": "small-lustrous-pearl",
         "quantity": 6
+      }
+    ]
+  },
+  {
+    "id": "warden-s-leather-belt",
+    "professionId": "leatherworking",
+    "name": "Warden's Leather Belt",
+    "category": "Leather Belts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "heavy-leather",
+        "quantity": 8
+      },
+      {
+        "materialId": "cured-medium-hide",
+        "quantity": 2
+      },
+      {
+        "materialId": "elemental-earth",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "westfall-stew",
+    "professionId": "cooking",
+    "name": "Westfall Stew",
+    "category": "Miscellaneous Cuisines",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "stringy-vulture-meat",
+        "quantity": 1
+      },
+      {
+        "materialId": "murloc-eye",
+        "quantity": 1
+      },
+      {
+        "materialId": "goretusk-snout",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "whirring-bronze-gizmo",
+    "professionId": "engineering",
+    "name": "Whirring Bronze Gizmo",
+    "category": "Parts",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bronze-bar",
+        "quantity": 2
+      },
+      {
+        "materialId": "wool-cloth",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "white-bandit-mask",
+    "professionId": "tailoring",
+    "name": "White Bandit Mask",
+    "category": "Hoods",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-mageweave",
+        "quantity": 1
+      },
+      {
+        "materialId": "bleach",
+        "quantity": 1
+      },
+      {
+        "materialId": "heavy-silken-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "woolen-bag",
+    "professionId": "tailoring",
+    "name": "Woolen Bag",
+    "category": "Bags",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "woolen-boots",
+    "professionId": "tailoring",
+    "name": "Woolen Boots",
+    "category": "Shoes",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 4
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 2
+      },
+      {
+        "materialId": "light-leather",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "woolen-cape",
+    "professionId": "tailoring",
+    "name": "Woolen Cape",
+    "category": "Cloaks",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 1
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      }
+    ]
+  },
+  {
+    "id": "woolen-reagent-bag",
+    "professionId": "tailoring",
+    "name": "Woolen Reagent Bag",
+    "category": "Specialty Bags",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "bolt-of-woolen-cloth",
+        "quantity": 3
+      },
+      {
+        "materialId": "fine-thread",
+        "quantity": 1
+      },
+      {
+        "materialId": "cerulean-dye",
+        "quantity": 1
       }
     ]
   }

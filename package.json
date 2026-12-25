@@ -7,7 +7,8 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "admin:add-recipe": "node scripts/add-recipe.js",
-    "admin:add-material": "node scripts/add-material.js"
+    "admin:add-material": "node scripts/add-material.js",
+    "admin:import-recipes": "node scripts/import-recipes.js"
   },
   "dependencies": {
     "@angular/common": "^22.0.0",

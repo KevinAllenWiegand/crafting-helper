@@ -1,5 +1,107 @@
 [
   {
+    "id": "bear-meat",
+    "name": "Bear Meat",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "black-dye",
+    "name": "Black Dye",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "black-whelp-scale",
+    "name": "Black Whelp Scale",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "bleach",
+    "name": "Bleach",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "blue-dye",
+    "name": "Blue Dye",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "boar-intestines",
+    "name": "Boar Intestines",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "briarthorn",
+    "name": "Briarthorn",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "herbalism"
+      }
+    ]
+  },
+  {
+    "id": "bruiseweed",
+    "name": "Bruiseweed",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "herbalism"
+      }
+    ]
+  },
+  {
+    "id": "buzzard-wing",
+    "name": "Buzzard Wing",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "chunk-of-boar-meat",
+    "name": "Chunk of Boar Meat",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "citrine",
+    "name": "Citrine",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
     "id": "coarse-stone",
     "name": "Coarse Stone",
     "sources": [
@@ -29,6 +131,133 @@
     ]
   },
   {
+    "id": "crisp-spider-meat",
+    "name": "Crisp Spider Meat",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "crocolisk-meat",
+    "name": "Crocolisk Meat",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "deeprock-salt",
+    "name": "Deeprock Salt",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "deviate-scale",
+    "name": "Deviate Scale",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "earthroot",
+    "name": "Earthroot",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "herbalism"
+      }
+    ]
+  },
+  {
+    "id": "elemental-air",
+    "name": "Elemental Air",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "elemental-earth",
+    "name": "Elemental Earth",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "elemental-water",
+    "name": "Elemental Water",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "elixir-of-agility",
+    "name": "Elixir of Agility",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "elixir-of-defense",
+    "name": "Elixir of Defense",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "elixir-of-giant-growth",
+    "name": "Elixir of Giant Growth",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "elixir-of-lesser-defense",
+    "name": "Elixir of Lesser Defense",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "elixir-of-minor-strength",
+    "name": "Elixir of Minor Strength",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "elixir-of-ogre-strength",
+    "name": "Elixir of Ogre Strength",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
     "id": "empty-vial",
     "name": "Empty Vial",
     "sources": [
@@ -47,6 +276,146 @@
     ]
   },
   {
+    "id": "firefin-snapper",
+    "name": "Firefin Snapper",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "fishing"
+      }
+    ]
+  },
+  {
+    "id": "flask-of-mojo",
+    "name": "Flask of Mojo",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "frilled-lichen",
+    "name": "Frilled Lichen",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "herbalism"
+      }
+    ]
+  },
+  {
+    "id": "globe-of-water",
+    "name": "Globe of Water",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "gold-bar",
+    "name": "Gold Bar",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "goldthorn",
+    "name": "Goldthorn",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "herbalism"
+      }
+    ]
+  },
+  {
+    "id": "gooey-spider-leg",
+    "name": "Gooey Spider Leg",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "goretusk-liver",
+    "name": "Goretusk Liver",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "goretusk-snout",
+    "name": "Goretusk Snout",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "gray-dye",
+    "name": "Gray Dye",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "greater-astral-essence",
+    "name": "Greater Astral Essence",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "enchanting"
+      }
+    ]
+  },
+  {
+    "id": "green-dye",
+    "name": "Green Dye",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "healing-potion",
+    "name": "Healing Potion",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "heart-of-the-wild",
+    "name": "Heart of the Wild",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "heavy-hide",
+    "name": "Heavy Hide",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
     "id": "heavy-kodo-meat",
     "name": "Heavy Kodo Meat",
     "sources": [
@@ -56,8 +425,216 @@
     ]
   },
   {
-    "id": "light-leather",
-    "name": "Light Leather",
+    "id": "heavy-silken-thread",
+    "name": "Heavy Silken Thread",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "heavy-stone",
+    "name": "Heavy Stone",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "holiday-spices",
+    "name": "Holiday Spices",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "holiday-spirits",
+    "name": "Holiday Spirits",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "hot-spices",
+    "name": "Hot Spices",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "ice-cold-milk",
+    "name": "Ice Cold Milk",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "iridescent-pearl",
+    "name": "Iridescent Pearl",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "iron-bar",
+    "name": "Iron Bar",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "iron-buckle",
+    "name": "Iron Buckle",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "iron-ore",
+    "name": "Iron Ore",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "ironweb-spider-silk",
+    "name": "Ironweb Spider Silk",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "jade",
+    "name": "Jade",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "kingsblood",
+    "name": "Kingsblood",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "herbalism"
+      }
+    ]
+  },
+  {
+    "id": "large-fang",
+    "name": "Large Fang",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "large-glimmering-shard",
+    "name": "Large Glimmering Shard",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "enchanting"
+      }
+    ]
+  },
+  {
+    "id": "leaded-vial",
+    "name": "Leaded Vial",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "lean-wolf-flank",
+    "name": "Lean Wolf Flank",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "lesser-astral-essence",
+    "name": "Lesser Astral Essence",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "enchanting"
+      }
+    ]
+  },
+  {
+    "id": "lesser-magic-essence",
+    "name": "Lesser Magic Essence",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "enchanting"
+      }
+    ]
+  },
+  {
+    "id": "lesser-moonstone",
+    "name": "Lesser Moonstone",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "lesser-mystic-essence",
+    "name": "Lesser Mystic Essence",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "enchanting"
+      }
+    ]
+  },
+  {
+    "id": "liferoot",
+    "name": "Liferoot",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "herbalism"
+      }
+    ]
+  },
+  {
+    "id": "light-hide",
+    "name": "Light Hide",
     "sources": [
       {
         "type": "profession",
@@ -75,12 +652,133 @@
     ]
   },
   {
-    "id": "medium-leather",
-    "name": "Medium Leather",
+    "id": "long-tail-feather",
+    "name": "Long Tail Feather",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "lucky-charm",
+    "name": "Lucky Charm",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "magenta-dye",
+    "name": "Magenta Dye",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "mageroyal",
+    "name": "Mageroyal",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "herbalism"
+      }
+    ]
+  },
+  {
+    "id": "mageweave-cloth",
+    "name": "Mageweave Cloth",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "malachite",
+    "name": "Malachite",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "mana-potion",
+    "name": "Mana Potion",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "medium-hide",
+    "name": "Medium Hide",
     "sources": [
       {
         "type": "profession",
         "professionId": "skinning"
+      }
+    ]
+  },
+  {
+    "id": "mild-spices",
+    "name": "Mild Spices",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "mithril-ore",
+    "name": "Mithril Ore",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "moss-agate",
+    "name": "Moss Agate",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "mote-of-magic",
+    "name": "Mote of Magic",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "murloc-eye",
+    "name": "Murloc Eye",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "murloc-fin",
+    "name": "Murloc Fin",
+    "sources": [
+      {
+        "type": "drop"
       }
     ]
   },
@@ -90,6 +788,16 @@
     "sources": [
       {
         "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "oily-blackmouth",
+    "name": "Oily Blackmouth",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "fishing"
       }
     ]
   },
@@ -104,6 +812,15 @@
     ]
   },
   {
+    "id": "perfect-deviate-scale",
+    "name": "Perfect Deviate Scale",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
     "id": "pristine-leather",
     "name": "Pristine Leather",
     "sources": [
@@ -114,12 +831,109 @@
     ]
   },
   {
+    "id": "pyrite",
+    "name": "Pyrite",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "raptor-egg",
+    "name": "Raptor Egg",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
     "id": "raw-brilliant-smallfish",
     "name": "Raw Brilliant Smallfish",
     "sources": [
       {
         "type": "profession",
         "professionId": "fishing"
+      }
+    ]
+  },
+  {
+    "id": "raw-bristle-whisker-catfish",
+    "name": "Raw Bristle Whisker Catfish",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "fishing"
+      }
+    ]
+  },
+  {
+    "id": "raw-longjaw-mud-snapper",
+    "name": "Raw Longjaw Mud Snapper",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "fishing"
+      }
+    ]
+  },
+  {
+    "id": "raw-redgill",
+    "name": "Raw Redgill",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "fishing"
+      }
+    ]
+  },
+  {
+    "id": "raw-rockscale-cod",
+    "name": "Raw Rockscale Cod",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "fishing"
+      }
+    ]
+  },
+  {
+    "id": "raw-spotted-yellowtail",
+    "name": "Raw Spotted Yellowtail",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "fishing"
+      }
+    ]
+  },
+  {
+    "id": "raw-whitescale-salmon",
+    "name": "Raw Whitescale Salmon",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "fishing"
+      }
+    ]
+  },
+  {
+    "id": "red-dye",
+    "name": "Red Dye",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "red-whelp-scale",
+    "name": "Red Whelp Scale",
+    "sources": [
+      {
+        "type": "drop"
       }
     ]
   },
@@ -143,11 +957,114 @@
     ]
   },
   {
+    "id": "rugged-leather",
+    "name": "Rugged Leather",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
+    "id": "ruined-leather-scraps",
+    "name": "Ruined Leather Scraps",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
+    "id": "rune-thread",
+    "name": "Rune Thread",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "runecloth",
+    "name": "Runecloth",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "salt",
+    "name": "Salt",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "scorpid-scale",
+    "name": "Scorpid Scale",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
+    "id": "shadow-oil",
+    "name": "Shadow Oil",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "shadow-protection-potion",
+    "name": "Shadow Protection Potion",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "shadow-silk",
+    "name": "Shadow Silk",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "shadowgem",
+    "name": "Shadowgem",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
     "id": "silk-cloth",
     "name": "Silk Cloth",
     "sources": [
       {
         "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "silken-thread",
+    "name": "Silken Thread",
+    "sources": [
+      {
+        "type": "vendor"
       }
     ]
   },
@@ -158,6 +1075,15 @@
       {
         "type": "profession",
         "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "silver-rod",
+    "name": "Silver Rod",
+    "sources": [
+      {
+        "type": "drop"
       }
     ]
   },
@@ -186,6 +1112,29 @@
     "sources": [
       {
         "type": "drop"
+      },
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
+    "id": "small-egg",
+    "name": "Small Egg",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "small-glimmering-shard",
+    "name": "Small Glimmering Shard",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "enchanting"
       }
     ]
   },
@@ -208,12 +1157,134 @@
     ]
   },
   {
+    "id": "soul-dust",
+    "name": "Soul Dust",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "enchanting"
+      }
+    ]
+  },
+  {
+    "id": "spider-ichor",
+    "name": "Spider Ichor",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "spider-s-silk",
+    "name": "Spider's Silk",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
     "id": "strange-dust",
     "name": "Strange Dust",
     "sources": [
       {
         "type": "profession",
         "professionId": "enchanting"
+      }
+    ]
+  },
+  {
+    "id": "stranglekelp",
+    "name": "Stranglekelp",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "herbalism"
+      }
+    ]
+  },
+  {
+    "id": "stringy-vulture-meat",
+    "name": "Stringy Vulture Meat",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "stringy-wolf-meat",
+    "name": "Stringy Wolf Meat",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "strong-flux",
+    "name": "Strong Flux",
+    "sources": [
+      {
+        "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "swiftness-potion",
+    "name": "Swiftness Potion",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "swiftthistle",
+    "name": "Swiftthistle",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "herbalism"
+      }
+    ]
+  },
+  {
+    "id": "tender-crocolisk-meat",
+    "name": "Tender Crocolisk Meat",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "thick-hide",
+    "name": "Thick Hide",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
+    "id": "tigerseye",
+    "name": "Tigerseye",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "mining"
+      }
+    ]
+  },
+  {
+    "id": "tin-bar",
+    "name": "Tin Bar",
+    "sources": [
+      {
+        "type": "drop"
       }
     ]
   },
@@ -228,11 +1299,85 @@
     ]
   },
   {
+    "id": "tough-condor-meat",
+    "name": "Tough Condor Meat",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "truesilver-bar",
+    "name": "Truesilver Bar",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "turtle-scale",
+    "name": "Turtle Scale",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
+    "id": "viridian-dye",
+    "name": "Viridian Dye",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "vision-dust",
+    "name": "Vision Dust",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "enchanting"
+      }
+    ]
+  },
+  {
     "id": "weak-flux",
     "name": "Weak Flux",
     "sources": [
       {
         "type": "vendor"
+      }
+    ]
+  },
+  {
+    "id": "white-spider-meat",
+    "name": "White Spider Meat",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "wildvine",
+    "name": "Wildvine",
+    "sources": [
+      {
+        "type": "drop"
+      }
+    ]
+  },
+  {
+    "id": "wool-cloth",
+    "name": "Wool Cloth",
+    "sources": [
+      {
+        "type": "drop"
       }
     ]
   }
