@@ -9,7 +9,6 @@
     </div>
     <div class="topbar-right">
       <span class="save-indicator"><span class="save-dot"></span> Saved locally</span>
-      <span class="version-tag">BETA</span>
     </div>
   </header>
 
@@ -81,6 +80,11 @@
                       <span>Yield {{ recipe.yield.min === recipe.yield.max ? recipe.yield.min : recipe.yield.min + '–' + recipe.yield.max }}</span>
                       <span class="meta-separator">·</span>
                       <span>{{ recipe.materials.length }} ingredients</span>
+                    </div>
+                    <div class="recipe-ingredients">
+                      @for (ingredient of recipeIngredients(recipe); track ingredient.id) {
+                        <span>{{ ingredient.name }} × {{ ingredient.quantity }}</span>
+                      }
                     </div>
                   </div>
                   <button class="add-button" (click)="addRecipe(recipe)" [attr.aria-label]="'Add ' + recipe.name">＋ <span>Add</span></button>

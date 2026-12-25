@@ -57,6 +57,19 @@ export class AppComponent {
   readonly professionName = (id: string): string => this.gameData.dataset().professions.find(p => p.id === id)?.name ?? id;
   readonly formatRange = formatRange;
 
+  recipeIngredients(recipe: Recipe): { id: string; name: string; quantity: number }[] {
+    const dataset = this.gameData.dataset();
+    return recipe.materials.map(ingredient => {
+      const item = dataset.recipes.find(recipe => recipe.id === ingredient.materialId)
+        ?? dataset.materials.find(material => material.id === ingredient.materialId);
+      return {
+        id: ingredient.materialId,
+        name: item?.name ?? ingredient.materialId,
+        quantity: ingredient.quantity,
+      };
+    });
+  }
+
   recipeSourceLabel(recipe: Recipe): string {
     const source = recipe.sources?.[0];
     if (source?.type === 'profession') {
