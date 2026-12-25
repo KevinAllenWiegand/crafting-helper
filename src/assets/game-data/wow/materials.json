@@ -425,6 +425,16 @@
     ]
   },
   {
+    "id": "heavy-leather",
+    "name": "Heavy Leather",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
     "id": "heavy-silken-thread",
     "name": "Heavy Silken Thread",
     "sources": [
@@ -643,6 +653,16 @@
     ]
   },
   {
+    "id": "light-leather",
+    "name": "Light Leather",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
     "id": "linen-cloth",
     "name": "Linen Cloth",
     "sources": [
@@ -719,6 +739,16 @@
   {
     "id": "medium-hide",
     "name": "Medium Hide",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
+    "id": "medium-leather",
+    "name": "Medium Leather",
     "sources": [
       {
         "type": "profession",
@@ -1262,6 +1292,16 @@
   {
     "id": "thick-hide",
     "name": "Thick Hide",
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
+    ]
+  },
+  {
+    "id": "thick-leather",
+    "name": "Thick Leather",
     "sources": [
       {
         "type": "profession",

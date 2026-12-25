@@ -70,6 +70,14 @@ export function calculateCraftingList(
       const required = demand.get(recipeId);
       if (!required) continue;
 
+      if (hasGatheringSource(recipe)) {
+        const current = materialMap.get(recipeId) ?? { min: 0, max: 0 };
+        current.min += required.min;
+        current.max += required.max;
+        materialMap.set(recipeId, current);
+        continue;
+      }
+
       const craftMin = Math.ceil(required.min / recipe.yield.max);
       const craftMax = Math.ceil(required.max / recipe.yield.min);
 
@@ -80,12 +88,11 @@ export function calculateCraftingList(
         preCraftMap.set(recipeId, existing);
       }
 
-      if (hasGatheringSource(recipe)) continue;
-
       for (const ingredient of recipe.materials) {
         const ingredientMin = ingredient.quantity * craftMin;
         const ingredientMax = ingredient.quantity * craftMax;
-        if (recipes.has(ingredient.materialId)) {
+        const ingredientRecipe = recipes.get(ingredient.materialId);
+        if (ingredientRecipe && !hasGatheringSource(ingredientRecipe)) {
           addDemand(demand, ingredient.materialId, ingredientMin, ingredientMax);
         } else {
           const current = materialMap.get(ingredient.materialId) ?? { min: 0, max: 0 };
