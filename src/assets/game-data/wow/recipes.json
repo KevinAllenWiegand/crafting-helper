@@ -3301,6 +3301,12 @@
         "materialId": "medium-leather",
         "quantity": 5
       }
+    ],
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
     ]
   },
   {
@@ -3665,6 +3671,12 @@
         "materialId": "ruined-leather-scraps",
         "quantity": 3
       }
+    ],
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
+      }
     ]
   },
   {
@@ -3992,6 +4004,12 @@
       {
         "materialId": "light-leather",
         "quantity": 4
+      }
+    ],
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
       }
     ]
   },
@@ -5916,6 +5934,12 @@
       {
         "materialId": "heavy-leather",
         "quantity": 6
+      }
+    ],
+    "sources": [
+      {
+        "type": "profession",
+        "professionId": "skinning"
       }
     ]
   },

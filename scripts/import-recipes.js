@@ -536,6 +536,9 @@ function mergeRecipes(
       yield: exportedRecipe.yield,
       materials: convertedMaterials,
     };
+    if (existing?.sources) {
+      convertedRecipe.sources = existing.sources;
+    }
 
     if (existing) {
       const index = merged.indexOf(existing);

@@ -57,6 +57,11 @@ export class AppComponent {
   readonly professionName = (id: string): string => this.gameData.dataset().professions.find(p => p.id === id)?.name ?? id;
   readonly formatRange = formatRange;
 
+  recipeSourceLabel(recipe: Recipe): string {
+    const source = recipe.sources?.[0];
+    return source ? this.sourceLabel(source) : this.professionName(recipe.professionId);
+  }
+
   selectProfession(profession: Profession): void {
     this.selectedProfessionId.set(profession.id);
     this.searchTerm.set('');
@@ -66,7 +71,7 @@ export class AppComponent {
 
   sourceLabel(source: MaterialSource): string {
     switch (source.type) {
-      case 'profession': return `Gathered · ${this.professionName(String(source['professionId'] ?? ''))}`;
+      case 'profession': return `Profession · ${this.professionName(String(source['professionId'] ?? ''))}`;
       case 'vendor': return `Vendor${source['vendorName'] ? ` · ${String(source['vendorName'])}` : ''}`;
       case 'drop': return `Drop${Array.isArray(source['droppedBy']) ? ` · ${(source['droppedBy'] as string[]).join(', ')}` : ''}`;
       default: return `${source.type.charAt(0).toUpperCase()}${source.type.slice(1)}`;

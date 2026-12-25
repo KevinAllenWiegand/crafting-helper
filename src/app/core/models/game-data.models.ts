@@ -24,6 +24,7 @@ export interface Recipe {
   category: string;
   yield: YieldRange;
   materials: RecipeIngredient[];
+  sources?: MaterialSource[];
 }
 
 export type MaterialSource =
