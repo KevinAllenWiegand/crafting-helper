@@ -1,12 +1,12 @@
 import { Injectable, signal } from '@angular/core';
 import { GameDataset, Profession } from '../models/game-data.models';
-import professions from '../../../assets/game-data/wow/professions.json';
-import recipes from '../../../assets/game-data/wow/recipes.json';
-import materials from '../../../assets/game-data/wow/materials.json';
+import professions from '../../../assets/game-data/wow-forever/professions.json';
+import recipes from '../../../assets/game-data/wow-forever/recipes.json';
+import materials from '../../../assets/game-data/wow-forever/materials.json';
 
 const initialDataset: GameDataset = {
-  gameId: 'wow',
-  gameName: 'World of Warcraft',
+  gameId: 'wow-forever',
+  gameName: 'World of Warcraft (Forever)',
   settings: {
     itemSearchUrlTemplate: 'https://www.wowhead.com/forever/search?q={name}'
   },

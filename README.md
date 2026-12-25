@@ -25,7 +25,7 @@ Use `npm install` instead of `npm ci` only when intentionally adding or updating
 
 Open this folder in VS Code, then select **Run and Debug** and choose **Debug Crafting Helper**. VS Code starts the Angular development server and launches Chrome for debugging.
 
-The **Debug add-material** and **Debug add-recipe** configurations run their corresponding Node.js scripts with prompts for the required values. They use the `wow` game folder by default.
+The **Debug add-material** and **Debug add-recipe** configurations run their corresponding Node.js scripts with prompts for the required values. They use the `wow-forever` game folder by default.
 
 ## Production build
 
@@ -42,7 +42,7 @@ The `outDir` setting in `tsconfig.json` (`dist/out-tsc`) is TypeScript's interna
 - `src/app/core/models`: game-agnostic profession, recipe, material and source contracts.
 - `src/app/core/calculations`: pure crafting-tree resolver.
 - `src/app/core/services`: dataset and local-storage state.
-- `src/assets/game-data/wow`: game-specific data, separate from application logic.
+- `src/assets/game-data/wow-forever`: game-specific data, separate from application logic.
 - `src/app/features`: UI feature components.
 
 ## Adding another game
@@ -62,14 +62,14 @@ Add a material:
 
 ```bash
 cd scripts
-node add-material.js --game wow --name "Copper Ore" --source "drop, profession:skinning"
+node add-material.js --game wow-forever --name "Copper Ore" --source "drop, profession:skinning"
 ```
 
 Add a recipe:
 
 ```bash
 cd scripts
-node add-recipe.js --game wow --professionId blacksmithing --name "Copper Chain" --category "Armor" --minYield 1 --maxYield 2 --materials "1 Copper Ore, 1 Tin Ore"
+node add-recipe.js --game wow-forever --professionId blacksmithing --name "Copper Chain" --category "Armor" --minYield 1 --maxYield 2 --materials "1 Copper Ore, 1 Tin Ore"
 ```
 
 The scripts reject duplicate names/IDs, missing professions or ingredients, malformed sources/material lists, and invalid yields. Recipe ingredients may be material names or existing recipe names. `minYield` and `maxYield` are optional and default to `1`. Material sources can be `drop` or `profession:<professionId>` entries separated by commas.

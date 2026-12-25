@@ -21,7 +21,7 @@ function usage() {
       '',
       'Sources are comma-separated. Use "drop", "vendor" or "profession:<professionId>".',
       'Example:',
-      '  node add-material.js --game wow --name "Copper Ore"',
+      '  node add-material.js --game wow-forever --name "Copper Ore"',
       '    --source "drop, vendor, profession:skinning"',
     ].join('\n'),
   );

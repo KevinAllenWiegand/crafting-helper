@@ -26,7 +26,7 @@ function usage() {
       'Omitted yields default to 1.',
       '',
       'Example:',
-      '  node add-recipe.js --game wow --professionId blacksmithing',
+      '  node add-recipe.js --game wow-forever --professionId blacksmithing',
       '    --name "Copper Chain" --category "Armor" --minYield 1 --maxYield 2',
       '    --materials "1 Copper Ore, 1 Tin Ore"',
     ].join('\n'),
