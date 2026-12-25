@@ -75,7 +75,12 @@
                 <article class="recipe-row">
                   <div class="recipe-symbol">⚒</div>
                   <div class="recipe-info">
-                    <strong>{{ recipe.name }}</strong>
+                    <div class="item-title">
+                      <strong>{{ recipe.name }}</strong>
+                      <a class="search-button" [href]="itemSearchUrl(recipe.name)" target="_blank"
+                        rel="noopener noreferrer" [attr.aria-label]="'Search for ' + recipe.name"
+                        [title]="'Search for ' + recipe.name">↗</a>
+                    </div>
                     <div class="recipe-meta">
                       <span>Yield {{ recipe.yield.min === recipe.yield.max ? recipe.yield.min : recipe.yield.min + '–' + recipe.yield.max }}</span>
                       <span class="meta-separator">·</span>
@@ -129,7 +134,12 @@
           @for (item of selectedRecipes(); track item.recipe.id) {
             <div class="selected-recipe">
               <div class="selected-recipe-info">
-                <strong>{{ item.recipe.name }}</strong>
+                <div class="item-title">
+                  <strong>{{ item.recipe.name }}</strong>
+                  <a class="search-button" [href]="itemSearchUrl(item.recipe.name)" target="_blank"
+                    rel="noopener noreferrer" [attr.aria-label]="'Search for ' + item.recipe.name"
+                    [title]="'Search for ' + item.recipe.name">↗</a>
+                </div>
                 <small>{{ professionName(item.recipe.professionId) }}</small>
               </div>
               <input class="quantity-input" type="number" min="1" step="1" [value]="item.selection.quantity"
@@ -150,7 +160,12 @@
               @for (item of craftingList.calculation().preCrafts; track item.recipe.id) {
                 <div class="requirement-row">
                   <div class="requirement-main">
-                    <strong>{{ item.recipe.name }}</strong>
+                    <div class="item-title">
+                      <strong>{{ item.recipe.name }}</strong>
+                      <a class="search-button" [href]="itemSearchUrl(item.recipe.name)" target="_blank"
+                        rel="noopener noreferrer" [attr.aria-label]="'Search for ' + item.recipe.name"
+                        [title]="'Search for ' + item.recipe.name">↗</a>
+                    </div>
                     <small>{{ recipeSourceLabel(item.recipe) }}</small>
                   </div>
                   <span class="requirement-quantity">{{ formatRange(item.quantity) }}</span>
@@ -165,7 +180,12 @@
             @for (item of craftingList.calculation().materials; track item.material.id) {
               <div class="material-row">
                 <div class="requirement-main">
-                  <strong>{{ item.material.name }}</strong>
+                  <div class="item-title">
+                    <strong>{{ item.material.name }}</strong>
+                    <a class="search-button" [href]="itemSearchUrl(item.material.name)" target="_blank"
+                      rel="noopener noreferrer" [attr.aria-label]="'Search for ' + item.material.name"
+                      [title]="'Search for ' + item.material.name">↗</a>
+                  </div>
                   <div class="source-list">
                     @if (item.material.sources.length === 0) {
                       <span class="source-tag unknown">Source not configured</span>

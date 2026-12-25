@@ -7,6 +7,9 @@ import materials from '../../../assets/game-data/wow/materials.json';
 const initialDataset: GameDataset = {
   gameId: 'wow',
   gameName: 'World of Warcraft',
+  settings: {
+    itemSearchUrlTemplate: 'https://www.wowhead.com/forever/search?q={name}'
+  },
   professions: professions as Profession[],
   recipes,
   materials

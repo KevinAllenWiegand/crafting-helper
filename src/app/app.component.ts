@@ -59,6 +59,11 @@ export class AppComponent {
   readonly professionName = (id: string): string => this.gameData.dataset().professions.find(p => p.id === id)?.name ?? id;
   readonly formatRange = formatRange;
 
+  itemSearchUrl(name: string): string {
+    const template = this.gameData.dataset().settings.itemSearchUrlTemplate;
+    return template.replaceAll('{name}', encodeURIComponent(name));
+  }
+
   recipeIngredients(recipe: Recipe): { id: string; name: string; quantity: number }[] {
     const dataset = this.gameData.dataset();
     return recipe.materials.map(ingredient => {

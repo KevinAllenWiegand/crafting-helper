@@ -39,9 +39,14 @@ export interface Material {
   sources: MaterialSource[];
 }
 
+export interface GameSettings {
+  itemSearchUrlTemplate: string;
+}
+
 export interface GameDataset {
   gameId: string;
   gameName: string;
+  settings: GameSettings;
   professions: Profession[];
   recipes: Recipe[];
   materials: Material[];
