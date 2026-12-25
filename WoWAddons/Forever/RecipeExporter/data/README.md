@@ -1,7 +1,30 @@
-After installing the Addon, log into each character. Open your profession window and type /exportrecipes. Do this for every profession.
+# Recipe Exporter Data
 
-Once you've done this with all of your characters, copy the RecipeExporter.lua file from you SavedVariables to here.
+> [!WARNING]
+> Do not copy this folder to your WoW addon folder.
 
-You may notice, in this lua file, that some items are named something like "Item #3466". You're going to have to manually resolve these by looking up the recipe on https://wowhead.com/forever. Update these now, so that the convert script picks them up.
+## Export recipes from WoW
 
-Run ConvertToJson.js via Node: node ConvertToJson.js
+1. Install the addon.
+2. Log in to each character.
+3. Open each profession window and run:
+
+   ```text
+   /exportrecipes
+   ```
+
+4. Repeat this for every profession on every character.
+
+## Prepare the exported data
+
+1. Copy the `RecipeExporter.lua` file from your WoW `SavedVariables` folder into this directory.
+2. Review the file for items named like `Item #3466`.
+3. Look up each unnamed item on [Wowhead's Forever database](https://wowhead.com/forever) and replace its placeholder name with the resolved recipe name.
+
+## Convert the data to JSON
+
+Run the conversion script with Node.js:
+
+```bash
+node ConvertToJson.js
+```
