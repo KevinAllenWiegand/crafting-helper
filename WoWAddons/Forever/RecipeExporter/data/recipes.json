@@ -1,0 +1,6170 @@
+{
+  "Tailoring": [
+    {
+      "recipe": "Spinning Wheel",
+      "materials": [
+        {
+          "name": "Simple Wood",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 3,
+          "source": "vendor"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Faction Banner",
+      "materials": [
+        {
+          "name": "Bolt of Linen Cloth",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Bolt of Runecloth",
+      "materials": [
+        {
+          "name": "Runecloth",
+          "count": 5,
+          "source": "drop"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Bolt of Mageweave",
+      "materials": [
+        {
+          "name": "Mageweave Cloth",
+          "count": 5,
+          "source": "drop"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Bolt of Silk Cloth",
+      "materials": [
+        {
+          "name": "Silk Cloth",
+          "count": 4,
+          "source": "drop"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Bolt of Woolen Cloth",
+      "materials": [
+        {
+          "name": "Wool Cloth",
+          "count": 3,
+          "source": "drop"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Bolt of Linen Cloth",
+      "materials": [
+        {
+          "name": "Linen Cloth",
+          "count": 2,
+          "source": "drop"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Red Mageweave Bag",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Red Dye",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Bags",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Mageweave Bag",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Bags",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Small Silk Pack",
+      "materials": [
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Heavy Leather",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 3,
+          "source": "vendor"
+        }
+      ],
+      "category": "Bags",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Woolen Bag",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Bags",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Red Linen Bag",
+      "materials": [
+        {
+          "name": "Bolt of Linen Cloth",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Red Dye",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Bags",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Linen Bag",
+      "materials": [
+        {
+          "name": "Bolt of Linen Cloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 3,
+          "source": "vendor"
+        }
+      ],
+      "category": "Bags",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Runecloth Reagent Bag",
+      "materials": [
+        {
+          "name": "Bolt of Runecloth",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Rugged Leather",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Rune Thread",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Viridian Dye",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Specialty Bags",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Woolen Reagent Bag",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Cerulean Dye",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        }
+      ],
+      "category": "Specialty Bags",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Linen Reagent Bag",
+      "materials": [
+        {
+          "name": "Bolt of Linen Cloth",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 6,
+          "source": "vendor"
+        }
+      ],
+      "category": "Specialty Bags",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Runecloth Cloak",
+      "materials": [
+        {
+          "name": "Bolt of Runecloth",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Ironweb Spider Silk",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Rune Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Long Silken Cloak",
+      "materials": [
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Mana Potion",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Azure Silk Cloak",
+      "materials": [
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Blue Dye",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Heavy Woolen Cloak",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Small Lustrous Pearl",
+          "count": 2,
+          "source": "drop"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Woolen Cape",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Linen Cloak",
+      "materials": [
+        {
+          "name": "Bolt of Linen Cloth",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Shadoweave Mask",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Shadow Silk",
+          "count": 8,
+          "source": "drop"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Hoods",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Red Mageweave Headband",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Red Dye",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Hoods",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "White Bandit Mask",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Bleach",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Hoods",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Pristine Circlet",
+      "materials": [
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Cerulean Dye",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        },
+        {
+          "name": "Pristine Leather",
+          "count": 4,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Silver Bar",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Hoods",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Filigreed Shining Circlet",
+      "materials": [
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 4,
+          "source": "vendor"
+        },
+        {
+          "name": "Cerulean Dye",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        },
+        {
+          "name": "Pyrite",
+          "count": 6,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Hoods",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Red Mageweave Shoulders",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Red Dye",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 3,
+          "source": "vendor"
+        }
+      ],
+      "category": "Spaulders",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Earthen Silk Shoulders",
+      "materials": [
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Elemental Earth",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 3,
+          "source": "vendor"
+        }
+      ],
+      "category": "Spaulders",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Green Silken Shoulders",
+      "materials": [
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Spaulders",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Double-stitched Woolen Shoulders",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Spaulders",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Dreamweave Vest",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Wildvine",
+          "count": 6,
+          "source": "drop"
+        },
+        {
+          "name": "Heart of the Wild",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Robes and Vests",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Red Mageweave Vest",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Red Dye",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Robes and Vests",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Crimson Silk Vest",
+      "materials": [
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Red Dye",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Robes and Vests",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Green Silk Armor",
+      "materials": [
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Green Dye",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Robes and Vests",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Greater Adept's Robe",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 3,
+          "source": "vendor"
+        },
+        {
+          "name": "Red Dye",
+          "count": 3,
+          "source": "vendor"
+        }
+      ],
+      "category": "Robes and Vests",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Blue Linen Vest",
+      "materials": [
+        {
+          "name": "Bolt of Linen Cloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Blue Dye",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Robes and Vests",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Red Mageweave Gloves",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Red Dye",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Gloves",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Black Mageweave Gloves",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Gloves",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Truefaith Gloves",
+      "materials": [
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Heavy Leather",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Healing Potion",
+          "count": 4,
+          "source": "drop"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Gloves",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Gloves of Meditation",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 3,
+          "source": "vendor"
+        },
+        {
+          "name": "Elixir of Wisdom",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        }
+      ],
+      "category": "Gloves",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Heavy Woolen Gloves",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Gloves",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Runecloth Belt",
+      "materials": [
+        {
+          "name": "Bolt of Runecloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Rune Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Invoker's Cord",
+      "materials": [
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Shadowgem",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Gray Dye",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Frothing Cord",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 4,
+          "source": "vendor"
+        },
+        {
+          "name": "Magenta Dye",
+          "count": 3,
+          "source": "drop"
+        },
+        {
+          "name": "Cerulean Dye",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        },
+        {
+          "name": "Globe of Water",
+          "count": 6,
+          "source": "drop"
+        }
+      ],
+      "category": "Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Gilded Cord",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 4,
+          "source": "vendor"
+        },
+        {
+          "name": "Magenta Dye",
+          "count": 3,
+          "source": "drop"
+        },
+        {
+          "name": "Cerulean Dye",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        },
+        {
+          "name": "Gold Bar",
+          "count": 6,
+          "source": "drop"
+        }
+      ],
+      "category": "Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Novice Arcanist's Sash",
+      "materials": [
+        {
+          "name": "Bolt of Linen Cloth",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Minor Mana Potion",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        }
+      ],
+      "category": "Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Red Mageweave Pants",
+      "materials": [
+        {
+          "name": "Bolt of Mageweave",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Red Dye",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leggings",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Heavy Woolen Pants",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 4,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leggings",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Colorful Kilt",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Red Dye",
+          "count": 3,
+          "source": "vendor"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leggings",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Simple Kilt",
+      "materials": [
+        {
+          "name": "Bolt of Linen Cloth",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leggings",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Simple Linen Pants",
+      "materials": [
+        {
+          "name": "Bolt of Linen Cloth",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leggings",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Spidersilk Boots",
+      "materials": [
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Medium Leather",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Spider's Silk",
+          "count": 4,
+          "source": "drop"
+        },
+        {
+          "name": "Iridescent Pearl",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Shoes",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Woolen Boots",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Light Leather",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Shoes",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Red Woolen Boots",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Light Leather",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Red Dye",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Shoes",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Linen Boots",
+      "materials": [
+        {
+          "name": "Bolt of Linen Cloth",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Light Leather",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Shoes",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Stylish Green Shirt",
+      "materials": [
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Green Dye",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Gray Dye",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Shirts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Brown Linen Shirt",
+      "materials": [
+        {
+          "name": "Bolt of Linen Cloth",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Shirts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    }
+  ],
+  "Blacksmithing": [
+    {
+      "recipe": "Anvil",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 5,
+          "source": "drop"
+        },
+        {
+          "name": "Coarse Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        },
+        {
+          "name": "Medium Leather",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Sharpening Wheel",
+      "materials": [
+        {
+          "name": "Rough Stone",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        },
+        {
+          "name": "Copper Bar",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Heavy Grinding Stone",
+      "materials": [
+        {
+          "name": "Heavy Stone",
+          "count": 3,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Coarse Grinding Stone",
+      "materials": [
+        {
+          "name": "Coarse Stone",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Rough Grinding Stone",
+      "materials": [
+        {
+          "name": "Rough Stone",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Rough Sharpening Stone",
+      "materials": [
+        {
+          "name": "Rough Stone",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Weapon Stones",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Rough Weightstone",
+      "materials": [
+        {
+          "name": "Rough Stone",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Weapon Stones",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Veteran's Silvered Chain Helm",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 15,
+          "source": "drop"
+        },
+        {
+          "name": "Coarse Grinding Stone",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        },
+        {
+          "name": "Silver Bar",
+          "count": 4,
+          "source": "drop"
+        },
+        {
+          "name": "Pristine Leather",
+          "count": 4,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Small Lustrous Pearl",
+          "count": 6,
+          "source": "drop"
+        }
+      ],
+      "category": "Mail Helmets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Silvered Bronze Shoulders",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 8,
+          "source": "drop"
+        },
+        {
+          "name": "Silver Bar",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Coarse Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        }
+      ],
+      "category": "Mail Pauldrons",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Crusader's Silvered Chain Shirt",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 20,
+          "source": "drop"
+        },
+        {
+          "name": "Coarse Grinding Stone",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        },
+        {
+          "name": "Silver Bar",
+          "count": 5,
+          "source": "drop"
+        },
+        {
+          "name": "Pristine Leather",
+          "count": 6,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Lesser Magic Essence",
+          "count": 8,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Mail Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Ironforge Breastplate",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 16,
+          "source": "drop"
+        },
+        {
+          "name": "Tigerseye",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "mining"
+        },
+        {
+          "name": "Rough Grinding Stone",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        }
+      ],
+      "category": "Mail Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Runed Copper Breastplate",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 12,
+          "source": "drop"
+        },
+        {
+          "name": "Shadowgem",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        },
+        {
+          "name": "Rough Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        }
+      ],
+      "category": "Mail Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Copper Chain Vest",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 8,
+          "source": "drop"
+        },
+        {
+          "name": "Malachite",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        },
+        {
+          "name": "Rough Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        }
+      ],
+      "category": "Mail Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Protector's Chain Shirt",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 4,
+          "source": "drop"
+        },
+        {
+          "name": "Rough Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        },
+        {
+          "name": "Tigerseye",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Mail Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Rough Copper Vest",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 4,
+          "source": "drop"
+        }
+      ],
+      "category": "Mail Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Patterned Bronze Bracers",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 5,
+          "source": "drop"
+        },
+        {
+          "name": "Coarse Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        }
+      ],
+      "category": "Mail Bracers",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Copper Bracers",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 2,
+          "source": "drop"
+        }
+      ],
+      "category": "Mail Bracers",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Silvered Bronze Gauntlets",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 8,
+          "source": "drop"
+        },
+        {
+          "name": "Silver Bar",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Coarse Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        }
+      ],
+      "category": "Mail Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Gemmed Copper Gauntlets",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 8,
+          "source": "drop"
+        },
+        {
+          "name": "Tigerseye",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        },
+        {
+          "name": "Malachite",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Mail Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Runed Copper Gauntlets",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 8,
+          "source": "drop"
+        },
+        {
+          "name": "Rough Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        }
+      ],
+      "category": "Mail Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Runed Copper Belt",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 10,
+          "source": "drop"
+        }
+      ],
+      "category": "Mail Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Crusader's Chain Belt",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 12,
+          "source": "drop"
+        },
+        {
+          "name": "Rough Grinding Stone",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        },
+        {
+          "name": "Pristine Leather",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Lesser Magic Essence",
+          "count": 2,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Mail Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Copper Chain Belt",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 6,
+          "source": "drop"
+        }
+      ],
+      "category": "Mail Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Rough Bronze Leggings",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 6,
+          "source": "drop"
+        }
+      ],
+      "category": "Mail Legguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Copper Chain Pants",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 4,
+          "source": "drop"
+        }
+      ],
+      "category": "Mail Legguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Green Iron Boots",
+      "materials": [
+        {
+          "name": "Iron Bar",
+          "count": 4,
+          "source": "drop"
+        },
+        {
+          "name": "Lesser Moonstone",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "mining"
+        },
+        {
+          "name": "Coarse Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        },
+        {
+          "name": "Green Dye",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Mail Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Silvered Bronze Boots",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 6,
+          "source": "drop"
+        },
+        {
+          "name": "Silver Bar",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Coarse Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        }
+      ],
+      "category": "Mail Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Copper Chain Boots",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 8,
+          "source": "drop"
+        }
+      ],
+      "category": "Mail Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Strange Copper Boots",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Strange Dust",
+          "count": 4,
+          "source": "disenchant"
+        },
+        {
+          "name": "Light Leather",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Mail Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Golden Iron Destroyer",
+      "materials": [
+        {
+          "name": "Iron Bar",
+          "count": 10,
+          "source": "drop"
+        },
+        {
+          "name": "Gold Bar",
+          "count": 4,
+          "source": "drop"
+        },
+        {
+          "name": "Lesser Moonstone",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "mining"
+        },
+        {
+          "name": "Strong Flux",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Heavy Leather",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Heavy Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        }
+      ],
+      "category": "Two-Handed Maces",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Bronze Warhammer",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 8,
+          "source": "drop"
+        },
+        {
+          "name": "Strong Flux",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Medium Leather",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Two-Handed Maces",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Heavy Copper Maul",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 12,
+          "source": "drop"
+        },
+        {
+          "name": "Weak Flux",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Light Leather",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Two-Handed Maces",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Copper Claymore",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 10,
+          "source": "drop"
+        },
+        {
+          "name": "Weak Flux",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Rough Grinding Stone",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        },
+        {
+          "name": "Light Leather",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Two-Handed Swords",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Copper Axe",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 6,
+          "source": "drop"
+        },
+        {
+          "name": "Weak Flux",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Linen Cloth",
+          "count": 2,
+          "source": "drop"
+        }
+      ],
+      "category": "One-Handed Axes",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Deadly Bronze Poniard",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 4,
+          "source": "drop"
+        },
+        {
+          "name": "Strong Flux",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Swiftness Potion",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Shadowgem",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "mining"
+        },
+        {
+          "name": "Coarse Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        },
+        {
+          "name": "Medium Leather",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Daggers",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Golden Rod",
+      "materials": [
+        {
+          "name": "Gold Bar",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Coarse Grinding Stone",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        }
+      ],
+      "category": "Inert Enchanting Rods",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Copper Rod",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Inert Enchanting Rods",
+      "yieldMax": 1,
+      "yieldMin": 1
+    }
+  ],
+  "Skinning": [
+    {
+      "recipe": "Field Guide",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Slimy Murloc Scale",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Camp Chair",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Simple Wood",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    }
+  ],
+  "Alchemy": [
+    {
+      "recipe": "Mana Well",
+      "materials": [
+        {
+          "name": "Peacebloom",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Fire Oil",
+      "materials": [
+        {
+          "name": "Firefin Snapper",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "fishing"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 2,
+      "yieldMin": 2
+    },
+    {
+      "recipe": "Blackmouth Oil",
+      "materials": [
+        {
+          "name": "Oily Blackmouth",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "fishing"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Cerulean Dye",
+      "materials": [
+        {
+          "name": "Frilled Lichen",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Sulfuric Acid",
+      "materials": [
+        {
+          "name": "Pyrite",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "mining"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Greater Discolored Healing Potion",
+      "materials": [
+        {
+          "name": "Leaded Vial",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Kingsblood",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Murloc Eye",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Recovery Potions",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Lesser Mana Potion",
+      "materials": [
+        {
+          "name": "Mageroyal",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Stranglekelp",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Recovery Potions",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Minor Mana Potion",
+      "materials": [
+        {
+          "name": "Mageroyal",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Peacebloom",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Recovery Potions",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Minor Discolored Healing Potion",
+      "materials": [
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Peacebloom",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Murloc Eye",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Recovery Potions",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Lesser Stoneshield Potion",
+      "materials": [
+        {
+          "name": "Mithril Ore",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        },
+        {
+          "name": "Goldthorn",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Leaded Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Potions",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Nature Protection Potion",
+      "materials": [
+        {
+          "name": "Liferoot",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Stranglekelp",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Leaded Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Potions",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Minor Spellblasting Potion",
+      "materials": [
+        {
+          "name": "Silverleaf",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Peacebloom",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Potions",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Minor Mender's Potion",
+      "materials": [
+        {
+          "name": "Mageroyal",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Bruiseweed",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Potions",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Elixir of Fire Power",
+      "materials": [
+        {
+          "name": "Fire Oil",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        },
+        {
+          "name": "Kingsblood",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Leaded Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Elixirs",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Elixir of Wisdom",
+      "materials": [
+        {
+          "name": "Mageroyal",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Briarthorn",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Elixirs",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Elixir of Minor Agility",
+      "materials": [
+        {
+          "name": "Swiftthistle",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Silverleaf",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Elixirs",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Elixir of Minor Fortitude",
+      "materials": [
+        {
+          "name": "Earthroot",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Peacebloom",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Elixirs",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Elixir of Minor Defense",
+      "materials": [
+        {
+          "name": "Silverleaf",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Peacebloom",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Elixirs",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Elixir of Minor Force",
+      "materials": [
+        {
+          "name": "Silverleaf",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Elixirs",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Minor Arcane Elixir",
+      "materials": [
+        {
+          "name": "Peacebloom",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Elixirs",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Draught of Water Breathing",
+      "materials": [
+        {
+          "name": "Stranglekelp",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Blackmouth Oil",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        },
+        {
+          "name": "Empty Vial",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Draughts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    }
+  ],
+  "Mining": [
+    {
+      "recipe": "Lodestone",
+      "materials": [
+        {
+          "name": "Rough Stone",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        },
+        {
+          "name": "Copper Bar",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Smelt Iron",
+      "materials": [
+        {
+          "name": "Iron Ore",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Smelted Bars",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Smelt Silver",
+      "materials": [
+        {
+          "name": "Silver Ore",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Smelted Bars",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Smelt Bronze",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Tin Bar",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Smelted Bars",
+      "yieldMax": 2,
+      "yieldMin": 2
+    },
+    {
+      "recipe": "Smelt Tin",
+      "materials": [
+        {
+          "name": "Tin Ore",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Smelted Bars",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Smelt Copper",
+      "materials": [
+        {
+          "name": "Copper Ore",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Smelted Bars",
+      "yieldMax": 1,
+      "yieldMin": 1
+    }
+  ],
+  "Cooking": [
+    {
+      "recipe": "Cookie's Feast",
+      "materials": [
+        {
+          "name": "Mystery Meat",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Heavy Kodo Meat",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Soothing Spices",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Basic Campfire",
+      "materials": [
+        {
+          "name": "Simple Wood",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Spider Sausage",
+      "materials": [
+        {
+          "name": "White Spider Meat",
+          "count": 2,
+          "source": "drop"
+        }
+      ],
+      "category": "Everyday Meals",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Charred Wolf Meat",
+      "materials": [
+        {
+          "name": "Stringy Wolf Meat",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Everyday Meals",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Curiously Tasty Omelet",
+      "materials": [
+        {
+          "name": "Raptor Egg",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Hot Spices",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Stamina Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Gooey Spider Cake",
+      "materials": [
+        {
+          "name": "Gooey Spider Leg",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Hot Spices",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Stamina Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Murloc Fin Soup",
+      "materials": [
+        {
+          "name": "Murloc Fin",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Hot Spices",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Stamina Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Herb Baked Egg",
+      "materials": [
+        {
+          "name": "Small Egg",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Mild Spices",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Stamina Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Blood Sausage",
+      "materials": [
+        {
+          "name": "Bear Meat",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Boar Intestines",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Spider Ichor",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Strength Food",
+      "yieldMax": 2,
+      "yieldMin": 2
+    },
+    {
+      "recipe": "Goretusk Liver Pie",
+      "materials": [
+        {
+          "name": "Goretusk Liver",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Mild Spices",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Strength Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Roasted Boar Meat",
+      "materials": [
+        {
+          "name": "Chunk of Boar Meat",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Strength Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Crocolisk Gumbo",
+      "materials": [
+        {
+          "name": "Tender Crocolisk Meat",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Hot Spices",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Agility Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Seasoned Wolf Kabob",
+      "materials": [
+        {
+          "name": "Lean Wolf Flank",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Mild Spices",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Agility Food",
+      "yieldMax": 3,
+      "yieldMin": 3
+    },
+    {
+      "recipe": "Crocolisk Steak",
+      "materials": [
+        {
+          "name": "Crocolisk Meat",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Mild Spices",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Agility Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Spiced Wolf Meat",
+      "materials": [
+        {
+          "name": "Stringy Wolf Meat",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Mild Spices",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Agility Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Barbecued Buzzard Wing",
+      "materials": [
+        {
+          "name": "Buzzard Wing",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Hot Spices",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Intellect Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Redridge Goulash",
+      "materials": [
+        {
+          "name": "Crisp Spider Meat",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Tough Condor Meat",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Intellect Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Baked Salmon",
+      "materials": [
+        {
+          "name": "Raw Whitescale Salmon",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "fishing"
+        },
+        {
+          "name": "Soothing Spices",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Spell Damage Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Spotted Yellowtail",
+      "materials": [
+        {
+          "name": "Raw Spotted Yellowtail",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "fishing"
+        }
+      ],
+      "category": "Spell Damage Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Longjaw Mud Snapper",
+      "materials": [
+        {
+          "name": "Raw Longjaw Mud Snapper",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "fishing"
+        }
+      ],
+      "category": "Attack Power Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Brilliant Smallfish",
+      "materials": [
+        {
+          "name": "Raw Brilliant Smallfish",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "fishing"
+        }
+      ],
+      "category": "Attack Power Food",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Filet of Redgill",
+      "materials": [
+        {
+          "name": "Raw Redgill",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "fishing"
+        }
+      ],
+      "category": "Fisherman's Delights",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Rockscale Cod",
+      "materials": [
+        {
+          "name": "Raw Rockscale Cod",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "fishing"
+        }
+      ],
+      "category": "Fisherman's Delights",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Bristle Whisker Catfish",
+      "materials": [
+        {
+          "name": "Raw Bristle Whisker Catfish",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "fishing"
+        }
+      ],
+      "category": "Fisherman's Delights",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Westfall Stew",
+      "materials": [
+        {
+          "name": "Stringy Vulture Meat",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Murloc Eye",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Goretusk Snout",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Miscellaneous Cuisines",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Egg Nog",
+      "materials": [
+        {
+          "name": "Small Egg",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Ice Cold Milk",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Holiday Spirits",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Holiday Spices",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Winter Veil Treats",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Gingerbread Cookie",
+      "materials": [
+        {
+          "name": "Small Egg",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Holiday Spices",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Winter Veil Treats",
+      "yieldMax": 1,
+      "yieldMin": 1
+    }
+  ],
+  "Engineering": [
+    {
+      "recipe": "Reagent Bot",
+      "materials": [
+        {
+          "name": "Handful of Copper Bolts",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Engineering"
+        },
+        {
+          "name": "Copper Tube",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Engineering"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Whirring Bronze Gizmo",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Wool Cloth",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Parts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Bronze Tube",
+      "materials": [
+        {
+          "name": "Bronze Bar",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Weak Flux",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Parts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Copper Modulator",
+      "materials": [
+        {
+          "name": "Handful of Copper Bolts",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Engineering"
+        },
+        {
+          "name": "Copper Bar",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Linen Cloth",
+          "count": 2,
+          "source": "drop"
+        }
+      ],
+      "category": "Parts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Copper Tube",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Weak Flux",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Parts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Coarse Blasting Powder",
+      "materials": [
+        {
+          "name": "Coarse Stone",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Parts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Arclight Spanner",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 6,
+          "source": "drop"
+        }
+      ],
+      "category": "Parts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Handful of Copper Bolts",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Parts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Rough Blasting Powder",
+      "materials": [
+        {
+          "name": "Rough Stone",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Parts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Rough Copper Bomb",
+      "materials": [
+        {
+          "name": "Copper Bar",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Handful of Copper Bolts",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Engineering"
+        },
+        {
+          "name": "Rough Blasting Powder",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Engineering"
+        },
+        {
+          "name": "Linen Cloth",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Explosives",
+      "yieldMax": 2,
+      "yieldMin": 2
+    },
+    {
+      "recipe": "Rough Dynamite",
+      "materials": [
+        {
+          "name": "Rough Blasting Powder",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Engineering"
+        },
+        {
+          "name": "Linen Cloth",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Explosives",
+      "yieldMax": 2,
+      "yieldMin": 2
+    },
+    {
+      "recipe": "Mechanical Squirrel",
+      "materials": [
+        {
+          "name": "Copper Modulator",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Engineering"
+        },
+        {
+          "name": "Handful of Copper Bolts",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Engineering"
+        },
+        {
+          "name": "Copper Bar",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Malachite",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Pets and Guardians",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Flying Tiger Goggles",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Tigerseye",
+          "count": 2,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Cloth Headgear",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Standard Scope",
+      "materials": [
+        {
+          "name": "Bronze Tube",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Engineering"
+        },
+        {
+          "name": "Moss Agate",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Scopes",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Crafted Light Shot",
+      "materials": [
+        {
+          "name": "Rough Blasting Powder",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Engineering"
+        },
+        {
+          "name": "Copper Bar",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Ammunition",
+      "yieldMax": 200,
+      "yieldMin": 200
+    }
+  ],
+  "Leatherworking": [
+    {
+      "recipe": "Camp Tent",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Thick Leather",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Cured Thick Hide",
+      "materials": [
+        {
+          "name": "Thick Hide",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Deeprock Salt",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Cured Heavy Hide",
+      "materials": [
+        {
+          "name": "Heavy Hide",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Salt",
+          "count": 3,
+          "source": "vendor"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Heavy Leather",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Cured Medium Hide",
+      "materials": [
+        {
+          "name": "Medium Hide",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Salt",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Medium Leather",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Cured Light Hide",
+      "materials": [
+        {
+          "name": "Light Hide",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Salt",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Light Leather",
+      "materials": [
+        {
+          "name": "Ruined Leather Scraps",
+          "count": 3,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Frost Leather Cloak",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Elemental Earth",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Elemental Water",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Hillman's Cloak",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Dark Leather Cloak",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Gray Dye",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Deviate Scale Cloak",
+      "materials": [
+        {
+          "name": "Deviate Scale",
+          "count": 8,
+          "source": "drop"
+        },
+        {
+          "name": "Cured Light Hide",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Fine Leather Cloak",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 10,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Embossed Leather Cloak",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Handstitched Leather Cloak",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Cloaks",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Big Voodoo Mask",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Flask of Mojo",
+          "count": 6,
+          "source": "drop"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Helmets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Nightscape Headband",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Helmets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Brawler's Leather Hood",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Medium Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Pristine Leather",
+          "count": 4,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Shadowgem",
+          "count": 4,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Leather Helmets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Stormrider's Leather Helm",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 12,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Medium Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cerulean Dye",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        }
+      ],
+      "category": "Leather Helmets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Barbaric Shoulders",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Heavy Hide",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Pauldrons",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Hillman's Shoulders",
+      "materials": [
+        {
+          "name": "Cured Medium Hide",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Medium Leather",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Pauldrons",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Nightscape Tunic",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 7,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Barbaric Harness",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 14,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Iron Buckle",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Leather Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Dusky Leather Armor",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 10,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Shadow Oil",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Toughened Leather Armor",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 10,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Light Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Moonglow Vest",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Light Hide",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 4,
+          "source": "vendor"
+        },
+        {
+          "name": "Small Lustrous Pearl",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Leather Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Fine Leather Tunic",
+      "materials": [
+        {
+          "name": "Cured Light Hide",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Light Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 4,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Embossed Leather Vest",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 4,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Trapper's Leather Armor",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 16,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Light Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Deviate Scale",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Leather Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Handstitched Leather Vest",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Dusky Bracers",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 16,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Black Dye",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Bracers",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Green Leather Bracers",
+      "materials": [
+        {
+          "name": "Cured Heavy Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Heavy Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Green Dye",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Bracers",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Light Leather Bracers",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 4,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Bracers",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Handstitched Leather Bracers",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 3,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Bracers",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Guardian Gloves",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Heavy Hide",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Barbaric Gloves",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Large Fang",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Hillman's Leather Gloves",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 14,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 4,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Pilferer's Gloves",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 10,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Lucky Charm",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Herbalist's Gloves",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Kingsblood",
+          "count": 4,
+          "source": "gather",
+          "gatherSkill": "herbalism"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Toughened Leather Gloves",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Medium Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Elixir of Lesser Defense",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Spider's Silk",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Fletcher's Gloves",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Long Tail Feather",
+          "count": 4,
+          "source": "drop"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Nimble Leather Gloves",
+      "materials": [
+        {
+          "name": "Elixir of Minor Agility",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        },
+        {
+          "name": "Medium Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Red Whelp Gloves",
+      "materials": [
+        {
+          "name": "Red Whelp Scale",
+          "count": 6,
+          "source": "drop"
+        },
+        {
+          "name": "Medium Leather",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Deviate Scale Gloves",
+      "materials": [
+        {
+          "name": "Perfect Deviate Scale",
+          "count": 2,
+          "source": "drop"
+        },
+        {
+          "name": "Deviate Scale",
+          "count": 6,
+          "source": "drop"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Fine Leather Gloves",
+      "materials": [
+        {
+          "name": "Cured Light Hide",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Light Leather",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Embossed Leather Gloves",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Gauntlets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Dusky Belt",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 10,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Black Dye",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Iron Buckle",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Green Leather Belt",
+      "materials": [
+        {
+          "name": "Cured Heavy Hide",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Heavy Leather",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Green Dye",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Iron Buckle",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Mender's Leather Belt",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Medium Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Iridescent Pearl",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Prowler's Leather Belt",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Medium Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Jade",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Skirmisher's Leather Belt",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Medium Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Citrine",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Skulker's Leather Belt",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Medium Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Spider's Silk",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Skycaller's Leather Belt",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Medium Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Elemental Water",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Stalker's Leather Belt",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Medium Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Elemental Air",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Warden's Leather Belt",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Medium Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Elemental Earth",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Dark Leather Belt",
+      "materials": [
+        {
+          "name": "Fine Leather Belt",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Medium Hide",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Gray Dye",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Deviate Scale Belt",
+      "materials": [
+        {
+          "name": "Perfect Deviate Scale",
+          "count": 10,
+          "source": "drop"
+        },
+        {
+          "name": "Deviate Scale",
+          "count": 10,
+          "source": "drop"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Fine Leather Belt",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Handstitched Leather Belt",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Belts",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Nightscape Pants",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 14,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 4,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Legguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Dusky Leather Leggings",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 10,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Black Dye",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Legguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Guardian Pants",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 12,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Bolt of Silk Cloth",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Legguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Dark Leather Pants",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 12,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Gray Dye",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Legguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Fine Leather Pants",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Bolt of Woolen Cloth",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Tailoring"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Legguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Light Leather Pants",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 10,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Light Hide",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Legguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Embossed Leather Pants",
+      "materials": [
+        {
+          "name": "Cured Light Hide",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Light Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Legguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Defender's Leather Pants",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Light Hide",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Elixir of Minor Fortitude",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        }
+      ],
+      "category": "Leather Legguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Handstitched Leather Pants",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Legguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Nightscape Boots",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 16,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Gray Leather Boots",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        },
+        {
+          "name": "Gray Dye",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Embossed Leather Boots",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 5,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Handstitched Leather Boots",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Black Whelp Slippers",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 12,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Light Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Black Whelp Scale",
+          "count": 2,
+          "source": "drop"
+        }
+      ],
+      "category": "Leather Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Dark Leather Boots",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 24,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Light Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Gray Dye",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Leather Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Moonglow Boots",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 12,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Light Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Small Lustrous Pearl",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Leather Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Murloc Scale Shoes",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 12,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Light Hide",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Slimy Murloc Scale",
+          "count": 4,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        }
+      ],
+      "category": "Leather Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Turtle Scale Helm",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 14,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Turtle Scale",
+          "count": 24,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Mail Helmets",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Turtle Scale Breastplate",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 6,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Turtle Scale",
+          "count": 12,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Mail Chestguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Turtle Scale Bracers",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Turtle Scale",
+          "count": 12,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Mail Bracers",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Turtle Scale Leggings",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 14,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Turtle Scale",
+          "count": 28,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Heavy Silken Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Mail Legguards",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Tough Scorpid Boots",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 12,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Scorpid Scale",
+          "count": 12,
+          "source": "gather",
+          "gatherSkill": "skinning"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 6,
+          "source": "vendor"
+        }
+      ],
+      "category": "Mail Boots",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Forceful Thick Armor Kit",
+      "materials": [
+        {
+          "name": "Thick Armor Kit",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Vision Dust",
+          "count": 2,
+          "source": "disenchant"
+        },
+        {
+          "name": "Elixir of Ogre Strength",
+          "count": 2,
+          "source": "drop"
+        }
+      ],
+      "category": "Armor Kits",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Thick Armor Kit",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Armor Kits",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Forceful Heavy Armor Kit",
+      "materials": [
+        {
+          "name": "Heavy Armor Kit",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Soul Dust",
+          "count": 2,
+          "source": "disenchant"
+        },
+        {
+          "name": "Elixir of Giant Growth",
+          "count": 2,
+          "source": "drop"
+        }
+      ],
+      "category": "Armor Kits",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Mystic Heavy Armor Kit",
+      "materials": [
+        {
+          "name": "Heavy Armor Kit",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Soul Dust",
+          "count": 2,
+          "source": "disenchant"
+        },
+        {
+          "name": "Lesser Mana Potion",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        }
+      ],
+      "category": "Armor Kits",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Heavy Armor Kit",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 5,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Armor Kits",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Forceful Medium Armor Kit",
+      "materials": [
+        {
+          "name": "Medium Armor Kit",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Strange Dust",
+          "count": 2,
+          "source": "disenchant"
+        },
+        {
+          "name": "Elixir of Minor Strength",
+          "count": 2,
+          "source": "drop"
+        }
+      ],
+      "category": "Armor Kits",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Mystic Medium Armor Kit",
+      "materials": [
+        {
+          "name": "Medium Armor Kit",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Strange Dust",
+          "count": 2,
+          "source": "disenchant"
+        },
+        {
+          "name": "Minor Mana Potion",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        }
+      ],
+      "category": "Armor Kits",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Medium Armor Kit",
+      "materials": [
+        {
+          "name": "Medium Leather",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 1,
+          "source": "vendor"
+        }
+      ],
+      "category": "Armor Kits",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Light Armor Kit",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        }
+      ],
+      "category": "Armor Kits",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Quickdraw Quiver",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 12,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Thick Hide",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Elixir of Agility",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 4,
+          "source": "vendor"
+        }
+      ],
+      "category": "Quivers",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Heavy Quiver",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Quivers",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Light Leather Quiver",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Quivers",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Thick Leather Ammo Pouch",
+      "materials": [
+        {
+          "name": "Thick Leather",
+          "count": 10,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Cured Thick Hide",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Elixir of Defense",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Silken Thread",
+          "count": 6,
+          "source": "vendor"
+        }
+      ],
+      "category": "Ammo Pouches",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Heavy Leather Ammo Pouch",
+      "materials": [
+        {
+          "name": "Heavy Leather",
+          "count": 8,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Fine Thread",
+          "count": 2,
+          "source": "vendor"
+        }
+      ],
+      "category": "Ammo Pouches",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Small Leather Ammo Pouch",
+      "materials": [
+        {
+          "name": "Light Leather",
+          "count": 3,
+          "source": "recipe",
+          "craftedBy": "Leatherworking"
+        },
+        {
+          "name": "Coarse Thread",
+          "count": 4,
+          "source": "vendor"
+        }
+      ],
+      "category": "Ammo Pouches",
+      "yieldMax": 1,
+      "yieldMin": 1
+    }
+  ],
+  "Enchanting": [
+    {
+      "recipe": "Enchanted Lute",
+      "materials": [
+        {
+          "name": "Simple Wood",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Strange Dust",
+          "count": 1,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Camping",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Dust to Motes",
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "count": 1,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Reagents",
+      "yieldMax": 3,
+      "yieldMin": 3
+    },
+    {
+      "recipe": "Runed Golden Rod",
+      "materials": [
+        {
+          "name": "Golden Rod",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        },
+        {
+          "name": "Iridescent Pearl",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Greater Astral Essence",
+          "count": 1,
+          "source": "disenchant"
+        },
+        {
+          "name": "Soul Dust",
+          "count": 1,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Runed Enchanting Rods",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Runed Silver Rod",
+      "materials": [
+        {
+          "name": "Silver Rod",
+          "count": 1,
+          "source": "drop"
+        },
+        {
+          "name": "Strange Dust",
+          "count": 3,
+          "source": "disenchant"
+        },
+        {
+          "name": "Lesser Magic Essence",
+          "count": 4,
+          "source": "disenchant"
+        },
+        {
+          "name": "Shadowgem",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Runed Enchanting Rods",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Runed Copper Rod",
+      "materials": [
+        {
+          "name": "Copper Rod",
+          "count": 1,
+          "source": "recipe",
+          "craftedBy": "Blacksmithing"
+        },
+        {
+          "name": "Mote of Magic",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Runed Enchanting Rods",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Chest - Greater Intellect",
+      "materials": [
+        {
+          "name": "Lesser Mystic Essence",
+          "count": 1,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Chest Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Chest - Inferior Stamina",
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "count": 1,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Chest Enchants",
+      "yieldMax": 2,
+      "yieldMin": 2
+    },
+    {
+      "recipe": "Enchant Bracer - Lesser Stamina",
+      "materials": [
+        {
+          "name": "Soul Dust",
+          "count": 1,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Bracer Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Bracer - Minor Strength",
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "count": 3,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Bracer Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Bracer - Minor Stamina",
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "count": 2,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Bracer Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Bracer - Minor Deflect",
+      "materials": [
+        {
+          "name": "Lesser Magic Essence",
+          "count": 1,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Bracer Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Bracer - Inferior Stamina",
+      "materials": [
+        {
+          "name": "Mote of Magic",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Bracer Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Gloves - Advanced Mining",
+      "materials": [
+        {
+          "name": "Vision Dust",
+          "count": 2,
+          "source": "disenchant"
+        },
+        {
+          "name": "Truesilver Bar",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Glove Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Gloves - Mining",
+      "materials": [
+        {
+          "name": "Soul Dust",
+          "count": 1,
+          "source": "disenchant"
+        },
+        {
+          "name": "Iron Ore",
+          "count": 1,
+          "source": "gather",
+          "gatherSkill": "mining"
+        }
+      ],
+      "category": "Glove Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Boots - Lesser Spirit",
+      "materials": [
+        {
+          "name": "Lesser Mystic Essence",
+          "count": 2,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Boots Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Boots - Lesser Agility",
+      "materials": [
+        {
+          "name": "Soul Dust",
+          "count": 1,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Boots Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Boots - Minor Stamina",
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "count": 4,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Boots Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Weapon - Revelation",
+      "materials": [
+        {
+          "name": "Soul Dust",
+          "count": 8,
+          "source": "disenchant"
+        },
+        {
+          "name": "Large Glimmering Shard",
+          "count": 6,
+          "source": "disenchant"
+        },
+        {
+          "name": "Greater Astral Essence",
+          "count": 2,
+          "source": "disenchant"
+        },
+        {
+          "name": "Cerulean Dye",
+          "count": 2,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        },
+        {
+          "name": "Sulfuric Acid",
+          "count": 4,
+          "source": "recipe",
+          "craftedBy": "Alchemy"
+        }
+      ],
+      "category": "Weapon Enchants",
+      "yieldMax": 10,
+      "yieldMin": 10
+    },
+    {
+      "recipe": "Enchant Shield - Lesser Protection",
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "count": 1,
+          "source": "disenchant"
+        },
+        {
+          "name": "Small Glimmering Shard",
+          "count": 1,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Shield Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Cloak - Lesser Shadow Resistance",
+      "materials": [
+        {
+          "name": "Lesser Astral Essence",
+          "count": 1,
+          "source": "disenchant"
+        },
+        {
+          "name": "Shadow Protection Potion",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Cloak Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Cloak - Minor Agility",
+      "materials": [
+        {
+          "name": "Lesser Astral Essence",
+          "count": 1,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Cloak Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Enchant Cloak - Minor Protection",
+      "materials": [
+        {
+          "name": "Strange Dust",
+          "count": 2,
+          "source": "disenchant"
+        }
+      ],
+      "category": "Cloak Enchants",
+      "yieldMax": 1,
+      "yieldMin": 1
+    },
+    {
+      "recipe": "Novice's Practice Wand",
+      "materials": [
+        {
+          "name": "Simple Wood",
+          "count": 1,
+          "source": "vendor"
+        },
+        {
+          "name": "Mote of Magic",
+          "count": 1,
+          "source": "drop"
+        }
+      ],
+      "category": "Wands",
+      "yieldMax": 1,
+      "yieldMin": 1
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: Recipe Exporter
+## Notes: Dumps profession recipes, categories, and reagents to SavedVariables
+## Version: 1.0
+## SavedVariables: RecipeExporterDB
+
+RecipeExporter.lua
