@@ -5,6 +5,8 @@ import { GameDataService } from './core/services/game-data.service';
 import { CraftingSelection, MaterialSource, Profession, Recipe } from './core/models/game-data.models';
 import { formatRange } from './core/calculations/crafting-calculator';
 
+const SELECTED_PROFESSION_STORAGE_KEY = 'crafting-helper:selected-profession:v1';
+
 @Component({
   selector: 'ch-root',
   standalone: true,
@@ -16,7 +18,7 @@ import { formatRange } from './core/calculations/crafting-calculator';
 export class AppComponent {
   readonly gameData = inject(GameDataService);
   readonly craftingList = inject(CraftingListService);
-  readonly selectedProfessionId = signal('blacksmithing');
+  readonly selectedProfessionId = signal(this.loadSelectedProfession());
   readonly searchTerm = signal('');
   readonly showClearConfirmation = signal(false);
 
@@ -84,6 +86,11 @@ export class AppComponent {
 
   selectProfession(profession: Profession): void {
     this.selectedProfessionId.set(profession.id);
+    try {
+      localStorage.setItem(SELECTED_PROFESSION_STORAGE_KEY, profession.id);
+    } catch {
+      // Storage may be unavailable.
+    }
     this.searchTerm.set('');
   }
 
@@ -111,5 +118,18 @@ export class AppComponent {
 
   trackById(_index: number, item: { id?: string; recipeId?: string }): string {
     return item.id ?? item.recipeId ?? String(_index);
+  }
+
+  private loadSelectedProfession(): string {
+    const professions = this.gameData.dataset().professions;
+    const defaultProfessionId = professions[0]?.id ?? '';
+    try {
+      const storedProfessionId = localStorage.getItem(SELECTED_PROFESSION_STORAGE_KEY);
+      return storedProfessionId && professions.some(profession => profession.id === storedProfessionId)
+        ? storedProfessionId
+        : defaultProfessionId;
+    } catch {
+      return defaultProfessionId;
+    }
   }
 }
