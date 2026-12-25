@@ -19,6 +19,11 @@ export function calculateCraftingList(
   const finalIds = new Set(selections.map(selection => selection.recipeId));
   const depthMemo = new Map<string, number>();
   const visiting = new Set<string>();
+  const hasGatheringSource = (recipe: Recipe): boolean =>
+    recipe.sources?.some(source =>
+      source.type === 'profession'
+      && professions.get(String(source['professionId']))?.type === 'gathering'
+    ) ?? false;
 
   const getDepth = (recipeId: string): number => {
     const cached = depthMemo.get(recipeId);
@@ -28,6 +33,11 @@ export function calculateCraftingList(
     const recipe = recipes.get(recipeId);
     if (!recipe) throw new Error(`Recipe "${recipeId}" was not found.`);
     let depth = 0;
+    if (hasGatheringSource(recipe)) {
+      depthMemo.set(recipeId, depth);
+      visiting.delete(recipeId);
+      return depth;
+    }
     for (const ingredient of recipe.materials) {
       if (recipes.has(ingredient.materialId)) {
         depth = Math.max(depth, getDepth(ingredient.materialId) + 1);
@@ -51,7 +61,7 @@ export function calculateCraftingList(
 
     // Process parent recipes before their dependencies. This ensures shared demand
     // is combined before a dependency's variable-yield craft count is rounded.
-    const ordered = topologicalParentFirst([...demand.keys()], recipes);
+    const ordered = topologicalParentFirst([...demand.keys()], recipes, hasGatheringSource);
     const preCraftMap = new Map<string, { min: number; max: number; depth: number }>();
     const materialMap = new Map<string, Demand>();
 
@@ -69,6 +79,8 @@ export function calculateCraftingList(
         existing.max += craftMax;
         preCraftMap.set(recipeId, existing);
       }
+
+      if (hasGatheringSource(recipe)) continue;
 
       for (const ingredient of recipe.materials) {
         const ingredientMin = ingredient.quantity * craftMin;
@@ -114,13 +126,18 @@ function addDemand(map: Map<string, Demand>, id: string, min: number, max: numbe
   map.set(id, current);
 }
 
-function topologicalParentFirst(rootIds: string[], recipes: Map<string, Recipe>): string[] {
+function topologicalParentFirst(
+  rootIds: string[],
+  recipes: Map<string, Recipe>,
+  hasGatheringSource: (recipe: Recipe) => boolean
+): string[] {
   const reachable = new Set<string>();
   const collect = (id: string): void => {
     if (reachable.has(id)) return;
     reachable.add(id);
     const recipe = recipes.get(id);
     if (!recipe) return;
+    if (hasGatheringSource(recipe)) return;
     for (const ingredient of recipe.materials) {
       if (recipes.has(ingredient.materialId)) collect(ingredient.materialId);
     }
@@ -130,6 +147,7 @@ function topologicalParentFirst(rootIds: string[], recipes: Map<string, Recipe>)
   const indegree = new Map([...reachable].map(id => [id, 0]));
   for (const id of reachable) {
     const recipe = recipes.get(id)!;
+    if (hasGatheringSource(recipe)) continue;
     for (const ingredient of recipe.materials) {
       if (reachable.has(ingredient.materialId)) {
         indegree.set(ingredient.materialId, (indegree.get(ingredient.materialId) ?? 0) + 1);

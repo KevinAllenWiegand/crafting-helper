@@ -59,7 +59,14 @@ export class AppComponent {
 
   recipeSourceLabel(recipe: Recipe): string {
     const source = recipe.sources?.[0];
-    return source ? this.sourceLabel(source) : this.professionName(recipe.professionId);
+    if (source?.type === 'profession') {
+      const sourceProfession = this.gameData.dataset().professions
+        .find(profession => profession.id === source['professionId']);
+      if (sourceProfession?.type === 'gathering') {
+        return this.sourceLabel(source);
+      }
+    }
+    return this.professionName(recipe.professionId);
   }
 
   selectProfession(profession: Profession): void {
