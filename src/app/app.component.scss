@@ -70,8 +70,11 @@ kbd { border: 1px solid #424650; border-radius: 3px; color: #737985; padding: 2p
 .selected-recipe { display: flex; align-items: center; gap: 8px; margin-top: 12px; }
 .selected-recipe-info { flex: 1; min-width: 0; }
 .selected-recipe-info small,.requirement-main small { display: block; color: #8b9099; font-size: 11.25px; margin-top: 4px; }
+.quantity-field { display: flex; flex-direction: column; align-items: center; align-self: flex-start; gap: 3px; flex: 0 0 auto; color: #8b9099; font-size: 9px; line-height: 1; white-space: nowrap; }
+.quantity-field .requirement-quantity { margin-top: 7px; }
 .quantity-input { width: 48px; height: 28px; border: 1px solid #414550; border-radius: 4px; background: #171a20; color: #e9e7e1; text-align: center; font-size: 13.75px; outline: 0; }
 .quantity-input:focus { border-color: #b28e58; }
+.owned-pre-craft-input { flex: 0 0 auto; }
 .remove-button { width: 24px; height: 26px; border: 0; background: transparent; color: #8e7773; font-size: 23.75px; cursor: pointer; }
 .remove-button:hover { color: #e29a8d; }
 .requirements-section { padding: 17px 0 4px; border-bottom: 1px solid #343741; }

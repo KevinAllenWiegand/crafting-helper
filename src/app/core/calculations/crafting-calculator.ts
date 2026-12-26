@@ -10,7 +10,8 @@ interface Demand {
 
 export function calculateCraftingList(
   selections: CraftingSelection[],
-  dataset: GameDataset
+  dataset: GameDataset,
+  ownedPreCrafts: Readonly<Record<string, number>> = {}
 ): CraftingCalculation {
   const recipes = new Map(dataset.recipes.map(recipe => [recipe.id, recipe]));
   const materials = new Map(dataset.materials.map(material => [material.id, material]));
@@ -62,7 +63,13 @@ export function calculateCraftingList(
     // Process parent recipes before their dependencies. This ensures shared demand
     // is combined before a dependency's variable-yield craft count is rounded.
     const ordered = topologicalParentFirst([...demand.keys()], recipes, hasGatheringSource);
-    const preCraftMap = new Map<string, { min: number; max: number; depth: number }>();
+    const preCraftMap = new Map<string, {
+      min: number;
+      max: number;
+      maximumMin: number;
+      maximumMax: number;
+      depth: number;
+    }>();
     const materialMap = new Map<string, Demand>();
 
     for (const recipeId of ordered) {
@@ -78,13 +85,24 @@ export function calculateCraftingList(
         continue;
       }
 
-      const craftMin = Math.ceil(required.min / recipe.yield.max);
-      const craftMax = Math.ceil(required.max / recipe.yield.min);
+      const maximumMin = Math.ceil(required.min / recipe.yield.max);
+      const maximumMax = Math.ceil(required.max / recipe.yield.min);
+      const owned = !finalIds.has(recipeId) ? ownedPreCrafts[recipeId] ?? 0 : 0;
+      const craftMin = Math.max(0, maximumMin - owned);
+      const craftMax = Math.max(0, maximumMax - owned);
 
       if (!finalIds.has(recipeId)) {
-        const existing = preCraftMap.get(recipeId) ?? { min: 0, max: 0, depth: depthMemo.get(recipeId) ?? 0 };
+        const existing = preCraftMap.get(recipeId) ?? {
+          min: 0,
+          max: 0,
+          maximumMin: 0,
+          maximumMax: 0,
+          depth: depthMemo.get(recipeId) ?? 0
+        };
         existing.min += craftMin;
         existing.max += craftMax;
+        existing.maximumMin += maximumMin;
+        existing.maximumMax += maximumMax;
         preCraftMap.set(recipeId, existing);
       }
 
@@ -108,7 +126,13 @@ export function calculateCraftingList(
         const recipe = recipes.get(recipeId)!;
         const profession = professions.get(recipe.professionId);
         if (!profession) throw new Error(`Profession "${recipe.professionId}" for "${recipe.name}" was not found.`);
-        return { recipe, profession, quantity, depth: quantity.depth };
+        return {
+          recipe,
+          profession,
+          quantity: { min: quantity.min, max: quantity.max },
+          maximum: { min: quantity.maximumMin, max: quantity.maximumMax },
+          depth: quantity.depth
+        };
       })
       .sort((a, b) => b.depth - a.depth || a.profession.sortOrder - b.profession.sortOrder || a.recipe.name.localeCompare(b.recipe.name));
 

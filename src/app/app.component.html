@@ -142,9 +142,12 @@
                 </div>
                 <small>{{ professionName(item.recipe.professionId) }}</small>
               </div>
-              <input class="quantity-input" type="number" min="1" step="1" [value]="item.selection.quantity"
-                [attr.aria-label]="'Quantity for ' + item.recipe.name"
-                (change)="updateQuantity(item.recipe.id, $any($event.target).value)">
+              <label class="quantity-field">
+                <span>Quantity</span>
+                <input class="quantity-input" type="number" min="1" step="1" [value]="item.selection.quantity"
+                  [attr.aria-label]="'Quantity for ' + item.recipe.name"
+                  (change)="updateQuantity(item.recipe.id, $any($event.target).value)">
+              </label>
               <button class="remove-button" (click)="craftingList.remove(item.recipe.id)" aria-label="Remove recipe">×</button>
             </div>
           }
@@ -168,7 +171,17 @@
                     </div>
                     <small>{{ recipeSourceLabel(item.recipe) }}</small>
                   </div>
-                  <span class="requirement-quantity">{{ formatRange(item.quantity) }}</span>
+                  <label class="quantity-field">
+                    <span>Already owned</span>
+                    <input class="quantity-input owned-pre-craft-input" type="number" min="0" [max]="item.maximum.max"
+                      step="1" [value]="craftingList.ownedPreCraftQuantity(item.recipe.id, item.maximum.max)"
+                      [attr.aria-label]="'Already owned for ' + item.recipe.name"
+                      (input)="updateOwnedPreCraftQuantity(item.recipe.id, $any($event.target).value, item.maximum.max)">
+                  </label>
+                  <div class="quantity-field">
+                    <span>Left to make</span>
+                    <span class="requirement-quantity">{{ formatRange(item.quantity) }}</span>
+                  </div>
                 </div>
               }
             </div>

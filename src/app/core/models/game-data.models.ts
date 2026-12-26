@@ -66,6 +66,7 @@ export interface PreCraftRequirement {
   recipe: Recipe;
   profession: Profession;
   quantity: QuantityRange;
+  maximum: QuantityRange;
   depth: number;
 }
 
@@ -83,4 +84,5 @@ export interface CraftingCalculation {
 export interface PersistedCraftingList {
   version: number;
   selections: CraftingSelection[];
+  ownedPreCrafts?: Record<string, number>;
 }

@@ -121,6 +121,12 @@ export class AppComponent {
     this.craftingList.setQuantity(recipeId, quantity);
   }
 
+  updateOwnedPreCraftQuantity(recipeId: string, value: string, max: number): void {
+    const quantity = value.trim() === '' ? 0 : Number(value);
+    if (!Number.isFinite(quantity)) return;
+    this.craftingList.setOwnedPreCraftQuantity(recipeId, Math.min(max, Math.max(0, Math.trunc(quantity))));
+  }
+
   trackById(_index: number, item: { id?: string; recipeId?: string }): string {
     return item.id ?? item.recipeId ?? String(_index);
   }
