@@ -192,14 +192,8 @@ function parseMaterials(value, materials, recipes) {
     const normalizedName = ingredientName.toLowerCase();
     const material = materialByName.get(normalizedName);
     const recipe = recipeByName.get(normalizedName);
-
-    if (material && recipe) {
-      throw new Error(
-        `Ingredient "${ingredientName}" exists as both a material and a recipe.`,
-      );
-    }
-
     const ingredient = material || recipe;
+    
     if (!ingredient) {
       throw new Error(
         `Ingredient "${ingredientName}" does not exist as a material or recipe in this game.`,

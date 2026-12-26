@@ -2644,6 +2644,34 @@
     ]
   },
   {
+    "id": "gemmed-copper-boots",
+    "professionId": "blacksmithing",
+    "name": "Gemmed Copper Boots",
+    "category": "Mail Boots",
+    "yield": {
+      "min": 1,
+      "max": 1
+    },
+    "materials": [
+      {
+        "materialId": "copper-bar",
+        "quantity": 2
+      },
+      {
+        "materialId": "tigerseye",
+        "quantity": 2
+      },
+      {
+        "materialId": "malachite",
+        "quantity": 2
+      },
+      {
+        "materialId": "light-leather",
+        "quantity": 4
+      }
+    ]
+  },
+  {
     "id": "gemmed-copper-gauntlets",
     "professionId": "blacksmithing",
     "name": "Gemmed Copper Gauntlets",
